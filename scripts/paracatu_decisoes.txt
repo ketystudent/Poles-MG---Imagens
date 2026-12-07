@@ -2179,3 +2179,258 @@
 2177 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
 2178 R 2 0.5 7 6.5 | Poste com pouca fiação
 2179 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2180 R 2.5 0.5 7.5 6.5 | Vegetação encobre o poste; Poste com pouca fiação
+2181 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2182 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2183 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2184 R 2.5 1 7.5 6.5 | Poste com pouca fiação
+2185 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2186 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste; Poste com pouca fiação
+2187 R 3.5 0 8.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada; Poste com pouca fiação
+2188 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2189 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2190 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2191 R 2.5 1.5 7.5 6.5 | Poste com pouca fiação
+2192 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2193 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2194 B | Foto muito borrada
+2195 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2196 R 2 1 7 6.5 | Poste com pouca fiação
+2197 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2198 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2199 R 3.5 0 8.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2200 R 1 0 6 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2201 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2202 R 2.5 1 7.5 6.5 | Poste encostado na fachada
+2203 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2204 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2205 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2206 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2207 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2208 R 2 1.5 7 6.5 | Poste com pouca fiação
+2209 R 2.5 0.5 7.5 6.5 | Poste encostado na fachada
+2210 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2211 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2212 R 2 1 7 6.5 | Poste com pouca fiação
+2213 R 2.5 1.5 7.5 6.5 | Poste com pouca fiação
+2214 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2215 R 1 0 6 6.5 | A foto original já é um close da fiação; base do poste não aparece; contraluz
+2216 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2217 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2218 R 2.5 0.5 7.5 6.5 | Poste com pouca fiação
+2219 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2220 R 4 0 9 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2221 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2222 B | Foto muito borrada
+2223 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2224 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2225 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2226 R 1.5 0.5 6.5 6.5 | Poste com pouca fiação
+2227 R 3.5 0 7 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+2228 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2229 R 3.5 0 7 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste com pouca fiação
+2230 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central
+2231 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2232 R 1.5 0.5 6.5 6.5 | Poste com pouca fiação
+2233 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2234 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste; Poste com pouca fiação
+2235 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central
+2236 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2237 R 0 0 5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste; Poste com pouca fiação
+2238 R 3.5 0 7 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+2239 R 4 0 9 6.5 | A foto original já é um close da fiação; base do poste não aparece; contraluz forte do sol; Poste com pouca fiação
+2240 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2241 R 1.5 0.5 6.5 6.5 | Poste com pouca fiação
+2242 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2243 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada; Foto com pouca nitidez
+2244 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste; Poste com pouca fiação
+2245 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2246 B | Foto muito borrada
+2247 R 1.5 0.5 6.5 6.5 | Vegetação encobre o poste; Poste com pouca fiação
+2248 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2249 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2250 R 1.5 0.5 6.5 6.5 | Poste com pouca fiação
+2251 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2252 B | Foto muito borrada
+2253 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2254 R 2 1 7 6.5 | Poste encostado na fachada; Poste com pouca fiação
+2255 R 2 1 7 6.5 | Há um segundo poste ao lado; zoom feito no poste central; Poste com pouca fiação
+2256 R 2 1 7 6.5 | Poste com pouca fiação
+2257 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2258 R 1.5 1 6.5 6.5 | Poste com pouca fiação
+2259 N | Poste não aparece em destaque (só prédio e fiação)
+2260 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2261 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2262 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2263 B | Foto muito borrada
+2264 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2265 B | Foto muito borrada
+2266 B | Foto muito borrada
+2267 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2268 R 1 0 6 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2269 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste; Foto com pouca nitidez
+2270 B | Foto muito borrada
+2271 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; contraluz
+2272 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2273 R 2 1.5 7 6.5 | Poste com pouca fiação
+2274 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2275 N | Poste não aparece na foto (só fachada e árvores)
+2276 R 1.5 0.5 6.5 6.5 | Poste com pouca fiação
+2277 R 4 0 9 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2278 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2279 R 2 0.5 7 6.5 | Poste com pouca fiação
+2280 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central
+2281 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2282 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2283 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2284 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2285 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2286 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2287 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central
+2288 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2289 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2290 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2291 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2292 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2293 B | Foto muito borrada
+2294 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2295 R 1 0 6 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada; Poste com pouca fiação
+2296 R 3.5 0 7 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+2297 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2298 R 2 1 7 6.5 | Poste com pouca fiação
+2299 R 2.5 1.5 7.5 6.5 | Poste com pouca fiação
+2300 R 1.5 1.5 6.5 6.5 | Poste com pouca fiação
+2301 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2302 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central; Poste com pouca fiação
+2303 R 1 0 6 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2304 R 2.5 1.5 7.5 6.5 | Poste com pouca fiação
+2305 R 1.5 2 6.5 6.5 | Poste com pouca fiação
+2306 R 2 1 7 6.5 | Poste com pouca fiação
+2307 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2308 R 1 0.5 6 6.5 | Poste com pouca fiação
+2309 R 2.5 1 7.5 6.5 | Poste com pouca fiação
+2310 R 1.5 1.5 6.5 6.5 | Poste com pouca fiação
+2311 R 1.5 1.5 6.5 6.5 | Vegetação encobre o poste; Poste com pouca fiação
+2312 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2313 R 1.5 1.5 6.5 6.5 | Poste com pouca fiação
+2314 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2315 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2316 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2317 B | Foto muito borrada
+2318 R 1 0 6 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2319 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2320 R 4 0 9 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central
+2321 R 1 0 6 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2322 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central
+2323 R 1.5 0.5 6.5 6.5 | Poste com pouca fiação
+2324 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2325 R 1.5 0.5 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2326 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2327 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2328 R 2 0.5 7 6.5 | Poste com pouca fiação
+2329 B | Foto muito borrada
+2330 R 2.5 0.5 7.5 6.5 | Poste encostado na fachada; Poste com pouca fiação
+2331 B | Foto muito borrada
+2332 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2333 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central
+2334 R 2.5 0.5 7.5 6.5 | Poste com pouca fiação
+2335 R 1.5 1.5 6.5 6.5 | Poste com pouca fiação
+2336 R 3.5 0 7 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+2337 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2338 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2339 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2340 R 3.5 0 7 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+2341 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2342 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2343 R 3.5 0 7 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste com pouca fiação
+2344 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2345 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2346 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste; Poste com pouca fiação
+2347 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2348 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2349 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2350 R 3 0 6.5 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+2351 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2352 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2353 R 3.5 0 7 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+2354 R 2.5 0.5 7.5 6.5 | Poste com pouca fiação
+2355 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2356 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2357 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2358 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2359 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2360 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2361 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2362 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2363 R 2 0.5 7 6.5 | Poste com pouca fiação
+2364 N | Poste não aparece em destaque (só muro e portão)
+2365 R 2 0.5 7 6.5 | Poste com pouca fiação
+2366 R 1.5 0.5 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2367 R 1.5 0.5 6.5 6.5 | Poste com pouca fiação
+2368 R 1.5 0.5 6.5 6.5 | Poste com pouca fiação
+2369 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2370 R 1 0 6 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2371 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2372 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2373 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2374 R 2.5 1.5 7.5 6.5 | Poste com pouca fiação
+2375 R 2 1 7 6.5 | Poste com pouca fiação
+2376 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central; Poste com pouca fiação
+2377 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2378 R 1 0 6 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2379 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2380 R 1.5 0.5 6.5 6.5 | Há um segundo poste ao lado; zoom feito no poste central; Poste com pouca fiação
+2381 R 1 0 6 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2382 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2383 R 2 1 7 6.5 | Poste com pouca fiação
+2384 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2385 R 1 0 6 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2386 R 2 1 7 6.5 | Poste com pouca fiação
+2387 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2388 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2389 R 2.5 1 7.5 6.5 | Poste com pouca fiação
+2390 R 2 0.5 7 6.5 | Vegetação encobre o poste; Poste com pouca fiação
+2391 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2392 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2393 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; contraluz
+2394 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2395 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2396 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2397 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2398 R 2.5 0.5 7.5 6.5 | Poste com pouca fiação
+2399 R 3 0.5 8 6.5 | Poste com pouca fiação
+2400 R 1.5 1 6.5 6.5 | Poste com pouca fiação
+2401 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2402 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2403 B | Foto muito borrada
+2404 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2405 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2406 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2407 R 2 1.5 7 6.5 | Poste com pouca fiação
+2408 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2409 R 2.5 1.5 7.5 6.5 | Poste com pouca fiação
+2410 R 3 1 8 6.5 | Vegetação encobre o poste; Poste com pouca fiação
+2411 R 3.5 0 7 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+2412 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2413 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2414 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central
+2415 R 2 1.5 7 6.5 | Poste com pouca fiação
+2416 R 1.5 1.5 6.5 6.5 | Poste com pouca fiação
+2417 R 4 0 9 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2418 R 2 1.5 7 6.5 | Poste com pouca fiação
+2419 R 4 0 9 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste; Poste com pouca fiação
+2420 B | Foto muito borrada
+2421 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2422 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2423 B | Foto muito borrada
+2424 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2425 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2426 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central
+2427 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2428 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2429 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2430 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2431 R 0.5 0 5.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2432 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2433 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2434 B | Foto muito borrada
