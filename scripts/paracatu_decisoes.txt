@@ -2905,3 +2905,221 @@
 2903 R 4 1 9 6.5 | Poste com pouca fiação
 2904 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
 2905 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2906 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2907 B | Foto muito borrada
+2908 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central
+2909 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central
+2910 R 2 0 6 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+2911 B | Foto muito borrada
+2912 B | Foto borrada
+2913 R 1.5 0.5 6.5 6.5 | Há um segundo poste ao lado; zoom feito no poste central; Poste com pouca fiação
+2914 B | Foto muito borrada
+2915 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2916 B | Foto borrada
+2917 R 1 1 6 6.5 | Poste com pouca fiação
+2918 R 3.5 0 7 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+2919 R 2.5 1 7.5 6.5 | Poste com pouca fiação
+2920 R 2 1 7 6.5 | Poste com pouca fiação
+2921 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2922 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2923 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; torre metálica ao lado
+2924 R 4.5 0 9.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2925 B | Foto muito borrada
+2926 R 2.5 2 7.5 7 | Vegetação encobre o poste; Poste com pouca fiação
+2927 B | Foto muito borrada
+2928 B | Foto muito borrada
+2929 R 2.5 2.5 7.5 7 | Foto com pouca nitidez; Poste com pouca fiação
+2930 B | Foto muito borrada
+2931 B | Foto muito borrada
+2932 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2933 R 2 0.5 7 6.5 | Poste com pouca fiação
+2934 B | Foto muito borrada
+2935 B | Foto muito borrada
+2936 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2937 B | Foto muito borrada
+2938 B | Foto muito borrada
+2939 B | Foto muito borrada
+2940 R 1 1.5 6 6.5 | Poste com pouca fiação
+2941 R 3.5 0 7 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+2942 B | Foto muito borrada
+2943 B | Foto muito borrada
+2944 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+2945 R 2 0.5 7 6.5 | Poste com pouca fiação
+2946 B | Foto muito borrada
+2947 B | Foto muito borrada
+2948 B | Foto muito borrada
+2949 R 2.5 0.5 7.5 6.5 | Poste com pouca fiação
+2950 R 3.5 0 8.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+2951 R 3 1 8 6.5 | Há um segundo poste ao lado; zoom feito no poste central; Poste com pouca fiação
+2952 R 2.5 1.5 7.5 6.5 | Poste com pouca fiação
+2953 R 3.5 0.5 8.5 6.5 | Há um segundo poste ao lado; zoom feito no poste central; Poste com pouca fiação
+2954 R 5.5 1.5 10 6.5 | Poste na borda direita; Poste com pouca fiação
+2955 R 1.5 1.5 6.5 6.5 | Há um segundo poste ao lado; zoom feito no poste central; Poste com pouca fiação
+2956 B | Foto muito borrada
+2957 R 2 1 7 6.5 | Poste com pouca fiação
+2958 R 2 1.5 7 6.5 | Vegetação encobre o poste; Poste com pouca fiação
+2959 R 4 0.5 9 6.5 | Foto com pouca nitidez; Poste com pouca fiação
+2960 R 3 1.5 8 6.5 | Foto com pouca nitidez; Poste com pouca fiação
+2961 R 2 1.5 7 6.5 | Foto com pouca nitidez; Poste com pouca fiação
+2962 B | Foto borrada
+2963 B | Foto muito borrada
+2964 R 3.5 0 8.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2965 B | Foto muito borrada
+2966 B | Foto muito borrada
+2967 B | Foto muito borrada
+2968 R 2.5 1 7.5 6.5 | Há um segundo poste ao lado; zoom feito no poste central; Poste com pouca fiação
+2969 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central
+2970 R 3 1.5 8 6.5 | Há um segundo poste ao lado; zoom feito no poste central; Poste com pouca fiação
+2971 R 3 1.5 8 6.5 | Poste com pouca fiação
+2972 R 2.5 1.5 7.5 6.5 | Poste com pouca fiação
+2973 R 4.5 0.5 9.5 6.5 | Vegetação encobre o poste; Poste com pouca fiação
+2974 R 5 1.5 10 6.5 | Poste na borda direita; Poste com pouca fiação
+2975 R 2.5 0 6 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+2976 B | Foto muito borrada
+2977 B | Foto muito borrada
+2978 R 3 1.5 8 6.5 | Poste com pouca fiação
+2979 B | Foto muito borrada
+2980 B | Foto muito borrada
+2981 R 2 1 7 6.5 | Poste com pouca fiação
+2982 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+2983 R 3.5 0 7 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+2984 B | Foto borrada
+2985 B | Foto muito borrada
+2986 B | Foto borrada
+2987 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+2988 B | Foto muito borrada
+2989 B | Foto borrada
+2990 B | Foto muito borrada
+2991 B | Foto muito borrada
+2992 B | Foto borrada
+2993 B | Foto muito borrada
+2994 B | Foto muito borrada
+2995 B | Foto muito borrada
+2996 B | Foto muito borrada
+2997 B | Foto muito borrada
+2998 R 2.5 1 7.5 6.5 | Poste com pouca fiação
+2999 R 2.5 1 7.5 6.5 | Vegetação encobre o poste; Poste com pouca fiação
+3000 B | Foto muito borrada
+3001 B | Foto borrada
+3002 B | Foto muito borrada
+3003 R 2 0.5 7 6.5 | Poste com pouca fiação
+3004 R 2 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+3005 R 2 3 7 8 | Poste distante; Poste com pouca fiação
+3006 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+3007 R 3 1 8 6.5 | Poste com pouca fiação
+3008 B | Foto muito borrada
+3009 B | Foto muito borrada
+3010 B | Foto muito borrada
+3011 B | Foto muito borrada
+3012 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+3013 R 3.5 0 8.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+3014 B | Foto muito borrada
+3015 B | Foto muito borrada
+3016 B | Foto muito borrada
+3017 B | Foto muito borrada
+3018 B | Foto muito borrada
+3019 R 4.5 1.5 9.5 6.5 | Poste com pouca fiação
+3020 R 3.5 0 8.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+3021 R 4.5 0 9.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+3022 B | Foto muito borrada
+3023 B | Foto muito borrada
+3024 B | Foto muito borrada
+3025 R 0 0 5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+3026 B | Foto muito borrada
+3027 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+3028 B | Foto muito borrada
+3029 R 4 1.5 9 6.5 | Poste com pouca fiação
+3030 R 2 1.5 7 6.5 | Há um segundo poste ao lado; zoom feito no poste central; Poste com pouca fiação
+3031 B | Foto muito borrada
+3032 R 2 1.5 7 6.5 | Poste encostado na fachada; Poste com pouca fiação
+3033 R 3 2 8 7 | Poste com pouca fiação
+3034 B | Foto muito borrada
+3035 B | Foto borrada
+3036 B | Foto muito borrada
+3037 B | Foto muito borrada
+3038 B | Foto muito borrada
+3039 R 4 0 9 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+3040 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central
+3041 R 1.5 0.5 6.5 6.5 | Poste com pouca fiação
+3042 R 4 0 7.5 6.5 | Foto horizontal com poste distante; equipamentos pouco visíveis; Vegetação encobre o poste
+3043 B | Foto borrada
+3044 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+3045 B | Foto muito borrada
+3046 R 3 1.5 8 6.5 | Foto com pouca nitidez; Há um segundo poste ao lado; zoom feito no poste central
+3047 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+3048 B | Foto muito borrada
+3049 B | Foto muito borrada
+3050 R 1.5 1 6.5 6.5 | Poste com pouca fiação
+3051 R 2 1 7 6.5 | Poste com pouca fiação
+3052 R 4.5 0 9.5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Há um segundo poste ao lado; zoom feito no poste central
+3053 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+3054 B | Foto muito borrada
+3055 R 3.5 0.5 8.5 6.5 | Poste com pouca fiação
+3056 R 4 0 9 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+3057 R 3 1 8 6.5 | Poste com pouca fiação
+3058 B | Foto borrada
+3059 B | Foto borrada
+3060 R 3.5 0.5 8.5 6.5 | Poste com pouca fiação
+3061 R 5 0.5 10 6.5 | Poste na borda direita; Poste com pouca fiação
+3062 B | Foto muito borrada
+3063 R 4.5 1 9.5 6.5 | Poste com pouca fiação
+3064 B | Foto muito borrada
+3065 B | Foto muito borrada
+3066 B | Foto muito borrada
+3067 B | Foto muito borrada
+3068 R 3.5 1 8.5 6.5 | Poste com pouca fiação
+3069 B | Foto muito borrada
+3070 R 2.5 1 7.5 6.5 | Foto com pouca nitidez; Poste com pouca fiação
+3071 R 2.5 1 7.5 6.5 | Foto com pouca nitidez; Poste com pouca fiação
+3072 R 2.5 1.5 7.5 6.5 | Poste com pouca fiação
+3073 B | Foto muito borrada
+3074 B | Foto muito borrada
+3075 B | Foto muito borrada
+3076 R 2 1.5 7 6.5 | Poste com pouca fiação
+3077 R 3.5 1.5 8.5 6.5 | Poste com pouca fiação
+3078 R 4.5 1 9.5 6.5 | Poste com pouca fiação
+3079 B | Foto muito borrada
+3080 B | Foto borrada
+3081 R 1.5 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+3082 R 4 0 9 6.5 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+3083 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+3084 R 5.5 0 10 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+3085 R 4 3 9 7.5 | Poste distante; Poste com pouca fiação
+3086 R 0 0 5 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+3087 R 2 2.5 7 7.5 | Foto com pouca nitidez; Poste com pouca fiação
+3088 R 4 2.5 9 7.5 | Poste com pouca fiação
+3089 B | Foto muito borrada
+3090 R 2 1.5 7 7 | Poste com pouca fiação
+3091 B | Foto muito borrada
+3092 R 3.5 2 8.5 7 | Poste com pouca fiação
+3093 R 3 1.5 8 7 | Poste com pouca fiação
+3094 B | Foto muito borrada
+3095 B | Foto muito borrada
+3096 R 2.5 1 7.5 6.5 | Poste com pouca fiação
+3097 B | Foto muito borrada
+3098 R 2.5 2 7.5 7 | Poste com pouca fiação
+3099 R 3 1 8 6.5 | Vegetação encobre o poste; Poste com pouca fiação
+3100 B | Foto muito borrada
+3101 B | Foto muito borrada
+3102 B | Foto borrada
+3103 B | Foto borrada
+3104 B | Foto muito borrada
+3105 R 3 0.5 8 6.5 | Poste com pouca fiação
+3106 R 1.5 2 6.5 7 | Poste com pouca fiação
+3107 R 2.5 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+3108 R 4.5 1 9.5 6.5 | Poste com pouca fiação
+3109 R 4.5 0 9.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+3110 B | Foto muito borrada
+3111 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+3112 R 5 0 10 6.5 | Poste na borda direita; Poste com pouca fiação
+3113 B | Foto muito borrada
+3114 R 3 0 8 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+3115 R 1 0.5 6 6.5 | Há um segundo poste ao lado; zoom feito no poste central; Poste com pouca fiação
+3116 R 1 0 6 6.5 | A foto original já é um close da fiação; base do poste não aparece; Poste com pouca fiação
+3117 R 3.5 0.5 8.5 6.5 | Poste com pouca fiação
+3118 R 2.5 0.5 7.5 6.5 | Poste com pouca fiação
+3119 B | Foto muito borrada
+3120 B | Foto muito borrada
+3121 B | Foto muito borrada
+3122 R 2.5 0.5 7.5 6.5 | Poste com pouca fiação
+3123 B | Foto muito borrada
