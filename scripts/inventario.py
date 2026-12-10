@@ -6,12 +6,17 @@ from PIL import Image
 
 root, out = sys.argv[1], sys.argv[2]
 rows, by_hash = [], {}
-for f in sorted(glob.glob(os.path.join(root, "*", "*", "**", "*.jpg"), recursive=True)):
+for f in sorted(glob.glob(os.path.join(root, "**", "*.jpg"), recursive=True)):
     rel = os.path.relpath(f, root)
     data = open(f, "rb").read()
     h = hashlib.md5(data).hexdigest()
-    im = Image.open(f)
-    w, hh = im.size
+    try:
+        im = Image.open(f)
+        w, hh = im.size
+    except Exception:  # arquivo vazio ou corrompido
+        rows.append({"rel": rel, "w": 0, "h": 0, "md5": h, "sharp": -1, "invalida": True})
+        by_hash.setdefault(h, []).append(rel)
+        continue
     g = im.convert("L")
     g = g.resize((500, max(3, round(500 * hh / w))))
     a = np.asarray(g, float)

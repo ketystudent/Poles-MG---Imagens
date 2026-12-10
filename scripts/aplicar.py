@@ -62,6 +62,8 @@ def montar(src, dst, box10):
     iw, ih = img.size
     box = [box10[0] * iw / 10, box10[1] * ih / 10, box10[2] * iw / 10, box10[3] * ih / 10]
     zb = fit_box(box, iw, ih, RIGHT_W / H)
+    if os.environ.get("PULAR_EXISTENTES") and os.path.exists(dst):
+        return zb
     canvas = Image.new("RGB", (W, H), "white")
     canvas.paste(painel_esquerdo(img, (zb[0] + zb[2]) / 2 / iw), (0, 0))
     canvas.paste(img.crop(zb).resize((RIGHT_W, H), Image.LANCZOS), (LEFT_W + GAP, 0))
@@ -116,7 +118,8 @@ def main():
             gerada = "Sim"
             if outros_ids and status == "OK":
                 status = "Revisar"
-        t, le = rel.split(os.sep)[:2]
+        partes = rel.split(os.sep)
+        t, le = (partes[0], partes[1]) if len(partes) >= 3 else ("", "")
         linhas.append([t, le, os.path.basename(rel), status, gerada, "; ".join(notas)])
     wb = Workbook()
     ws = wb.active

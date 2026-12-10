@@ -20,7 +20,10 @@ for p in range(0, len(uniq), COLS * ROWS):
     d = ImageDraw.Draw(sheet, "RGBA")
     for k, r in enumerate(uniq[p:p + COLS * ROWS]):
         i = p + k
-        im = Image.open(os.path.join(root, r["rel"])).convert("RGB")
+        if r.get("invalida"):
+            im = Image.new("RGB", (200, 260), (90, 0, 0))
+        else:
+            im = Image.open(os.path.join(root, r["rel"])).convert("RGB")
         im.thumbnail((CW - 24, CH - 30))
         ox = (k % COLS) * CW + 20
         oy = (k // COLS) * CH + 26
