@@ -1598,3 +1598,123 @@
 1597 R 0 0 5 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
 1598 1.8 0 6.8 6
 1599 R 0 0 5 6 | Poste no canto da foto; Poste com pouca fiação; Poste inclinado
+1600 R 1.8 0 6.8 6 | Poste encostado na fachada
+1601 1 0 6 6
+1602 R 1.8 0 6.8 6 | Poste encostado na fachada; Poste com pouca fiação
+1603 R 3 0 8 6 | Poste encostado na fachada
+1604 R 5 0 10 6 | Poste no canto da foto
+1605 R 1.55 0 5.05 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1606 R 0 0 5 6 | Poste encostado na fachada
+1607 1.8 0 6.8 6
+1608 R 0 0 5 6 | Poste no canto da foto; Poste encostado na fachada
+1609 R 2.3 0 7.3 6 | Poste encostado na fachada
+1610 R 0 0 5 6 | Poste no canto da foto; Poste com pouca fiação; Foto com pouca nitidez
+1611 0.8 0 5.8 6
+1612 R 0 0 5 6 | Poste no canto da foto; Poste encostado na fachada
+1613 R 6.5 0 10 6 | Poste no canto da foto; Foto horizontal com poste distante; equipamentos pouco visíveis; Poste encostado na fachada
+1614 3.5 0 8.5 6
+1615 R 1.75 0 5.25 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste encostado na fachada
+1616 R 1 0 6 6 | Poste encostado na fachada
+1617 R 3 0 8 6 | Poste com pouca fiação; Poste inclinado
+1618 R 2.25 0 5.75 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Foto com pouca nitidez
+1619 R 1.05 0 4.55 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste com pouca fiação
+1620 R 1 0 6 6 | Poste encostado na fachada
+1621 R 2.25 0 5.75 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1622 R 3 0 8 6 | Poste encostado na fachada
+1623 R 0 0 5 6 | Poste no canto da foto; Poste encostado na fachada
+1624 R 1.55 0 5.05 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste encostado na fachada
+1625 N | Sem poste em destaque (prédio)
+1626 R 0 0 5 6 | Poste no canto da foto; Poste encostado na fachada
+1627 R 0 0 5 6 | Poste no canto da foto; Poste encostado na fachada
+1628 R 0 0 5 6 | Poste no canto da foto; Poste com pouca fiação
+1629 4 0 9 6
+1630 R 4 0 9 6 | Poste inclinado
+1631 R 3 0 8 6 | Vegetação encobre o poste; Poste com pouca fiação
+1632 R 3 0 8 6 | Poste com pouca fiação; Foto com pouca nitidez
+1633 R 0.5 0 5.5 6 | Poste encostado na fachada
+1634 R 3 0 8 6 | Poste encostado na fachada
+1635 R 5 0 10 6 | Poste no canto da foto; Poste com pouca fiação; Poste inclinado
+1636 R 0 0 5 6 | Poste encostado na fachada
+1637 R 5 0 10 6 | Poste no canto da foto; Poste com pouca fiação
+1638 R 0 0 5 6 | Poste no canto da foto; Poste com pouca fiação
+1639 R 5 0 10 6 | Poste no canto da foto; Poste com pouca fiação
+1640 R 3.5 0 8.5 6 | Poste encostado na fachada; Poste inclinado
+1641 R 0 0 5 6 | Poste inclinado
+1642 R 1.5 0 6.5 6 | Poste com pouca fiação
+1643 R 0.25 0 3.75 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste com pouca fiação
+1644 R 2.5 0 7.5 6 | Poste encostado na fachada
+1645 R 3 0 8 6 | Poste inclinado
+1646 N | Sem poste na foto (caminhão e rua)
+1647 2.8 0 7.8 6
+1648 0 0 5 6
+1649 1 0 6 6
+1650 R 0 0 5 6 | Poste no canto da foto
+1651 R 2.3 0 7.3 6 | Poste com pouca fiação
+1652 R 0.3 0 5.3 6 | Poste encostado na fachada
+1653 R 3.5 0 8.5 6 | Poste encostado na fachada; Poste inclinado
+1654 R 3.5 0 8.5 6 | Poste encostado na fachada
+1655 1 0 6 6
+1656 R 0 0 3.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste no canto da foto
+1657 R 0 0 5 6 | Poste encostado na fachada
+1658 R 0.55 0 4.05 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1659 R 0 0 5 6 | Poste com pouca fiação
+1660 0.8 0 5.8 6
+1661 R 2 0 7 6 | Poste inclinado
+1662 2.3 0 7.3 6
+1663 R 5 0 10 6 | Poste no canto da foto; Poste encostado na fachada
+1664 2.5 0 7.5 6
+1665 R 0 0 3.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste no canto da foto; Poste encostado na fachada
+1666 R 0 0 5 6 | Poste com pouca fiação
+1667 R 1 0 6 6 | Poste encostado na fachada
+1668 2.5 0 7.5 6
+1669 R 1.5 0 6.5 6 | Poste com pouca fiação
+1670 R 0 0 5 6 | Poste no canto da foto
+1671 R 4 0 9 6 | Poste encostado na fachada
+1672 R 3 0 8 6 | Poste encostado na fachada
+1673 R 1.5 0 6.5 6 | Poste com pouca fiação
+1674 R 3 0 8 6 | Poste com pouca fiação
+1675 R 0 0 5 6 | Poste no canto da foto; Poste com pouca fiação
+1676 R 0 0 5 6 | Poste no canto da foto; Poste encostado na fachada
+1677 R 1.55 0 5.05 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1678 0.8 0 5.8 6
+1679 R 2.8 0 7.8 6 | Poste encostado na fachada
+1680 R 0 0 3.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste no canto da foto; Vegetação encobre o poste; Poste com pouca fiação
+1681 R 2.5 0 7.5 6 | Poste inclinado; Poste com pouca fiação; Vegetação encobre o poste
+1682 R 2.5 0 7.5 6 | Poste encostado na fachada
+1683 R 0 0 5 6 | Poste no canto da foto; Poste encostado na fachada
+1684 R 0 0 5 6 | Poste no canto da foto
+1685 R 1.8 0 6.8 6 | Poste encostado na fachada
+1686 R 2.25 0 5.75 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1687 R 2.3 0 7.3 6 | Poste encostado na fachada
+1688 B | Foto muito borrada
+1689 R 0 0 5 6 | Poste no canto da foto
+1690 R 5 0 10 6 | Poste no canto da foto; Poste encostado na fachada
+1691 R 2 0 7 6 | Poste inclinado; Vegetação encobre o poste
+1692 R 0.25 0 3.75 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste no canto da foto; Poste com pouca fiação
+1693 R 1.25 0 4.75 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1694 R 0.8 0 5.8 6 | Poste encostado na fachada
+1695 R 5.55 0 9.05 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste com pouca fiação
+1696 R 0 0 5 6 | Poste no canto da foto; Poste encostado na fachada
+1697 R 3.55 0 7.05 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1698 R 0 0 5 6 | Poste no canto da foto; Poste inclinado; Poste com pouca fiação
+1699 R 1.05 0 4.55 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste com pouca fiação
+1700 R 6.5 0 10 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste no canto da foto; Poste com pouca fiação
+1701 3 0 8 6
+1702 R 0 0 5 6 | Poste no canto da foto; Poste encostado na fachada
+1703 B | Foto muito borrada
+1704 R 0.25 0 3.75 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste com pouca fiação
+1705 R 0.75 0 4.25 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste com pouca fiação
+1706 R 3.8 0 8.8 6 | Poste encostado na fachada
+1707 R 2.8 0 7.8 6 | Poste inclinado
+1708 R 0.75 0 4.25 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste com pouca fiação
+1709 R 4.5 0 9.5 6 | Poste encostado na fachada
+1710 R 1.25 0 4.75 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste encostado na fachada
+1711 R 1.5 0 6.5 6 | Foto com pouca nitidez
+1712 R 0 0 5 6 | Poste encostado na fachada; Foto com pouca nitidez
+1713 3 0 8 6
+1714 4.8 0 9.8 6
+1715 R 3.25 0 6.75 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1716 R 0 0 5 6 | Poste no canto da foto; Poste encostado na fachada
+1717 R 2.5 0 7.5 6 | Poste encostado na fachada
+1718 R 2.75 0 6.25 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste com pouca fiação
+1719 3 0 8 6
