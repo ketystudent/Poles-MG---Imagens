@@ -1,0 +1,40 @@
+0 R 1 0 6.5 5.5 | Poste encostado na fachada
+1 R 2.5 0 6 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+2 1 0 6.5 6
+3 R 2.5 0 7.5 5.5 | A foto original já é um close da fiação; base do poste não aparece
+4 R 2.5 0 7.5 6 | Poste com pouca fiação
+5 R 1 0 6.5 6 | Poste encostado na fachada
+6 R 4 0.5 9.5 6.5 | Poste encostado na fachada
+7 1 0.5 6 6
+8 R 1.5 0.5 6.5 5.5 | Poste com pouca fiação
+9 R 1 0 6 6 | Poste encostado na fachada
+10 R 1.5 0.5 6.5 6 | Poste encostado na fachada
+11 R 2 0 7 6 | Poste encostado na fachada
+12 R 1.5 0 7 5.5 | Poste encostado na fachada
+13 R 2 0 7 5.5 | Poste encostado na fachada
+14 R 3 0 7 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+15 R 3 0 6.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+16 R 3.5 0 6.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+17 2 0.5 7 6
+18 R 1.5 0 7 6 | A foto original já é um close da fiação; base do poste não aparece
+19 N | Sem poste na foto (apenas fachada)
+20 R 2.5 0 6 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+21 1 0 6.5 5.5
+22 R 1.5 0 7 6 | A foto original já é um close da fiação; base do poste não aparece
+23 R 3 0 6.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+24 R 1 0 7 6 | A foto original já é um close da fiação; base do poste não aparece
+25 B | Foto muito borrada
+26 R 1 0 6.5 6 | A foto original já é um close da fiação; base do poste não aparece
+27 R 2 0 7 6 | Poste encostado na fachada
+28 R 0.5 0 6 6 | Poste encostado na fachada
+29 1 0 6.5 5.5
+30 R 0 0 4.5 5.5 | Poste no canto da foto
+31 1.5 0 6.5 6
+32 N | Sem poste na foto (apenas fachada)
+33 B | Foto muito borrada
+34 R 1.5 0.5 7 6 | Poste encostado na fachada
+35 R 1 0 6.5 6 | Poste encostado na fachada
+36 R 3 0 6.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+37 R 0 0 5 6 | Poste encostado na fachada
+38 R 0.5 0 6 6 | Vegetação encobre o poste
+39 R 0 0 5 6 | Poste encostado na fachada
