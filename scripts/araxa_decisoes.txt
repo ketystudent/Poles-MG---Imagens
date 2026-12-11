@@ -1718,3 +1718,229 @@
 1717 R 2 0.5 8 6.5 | Vegetação encobre o poste
 1718 R 2 0 7.5 5.5 | Poste encostado na fachada
 1719 N | Sem poste na foto (apenas fachada)
+1720 R 0 0 5.5 6 | A foto original já é um close da fiação; base do poste não aparece
+1721 R 2 0.5 7.5 7 | A foto original já é um close da fiação; base do poste não aparece
+1722 R 1.5 0.5 7 7 | A foto original já é um close da fiação; base do poste não aparece
+1723 R 3 1 8.5 7 | Foto original pequena; zoom com pouca nitidez
+1724 R 0.5 0 6.5 7 | A foto original já é um close da fiação; base do poste não aparece
+1725 B | Foto muito borrada
+1726 R 1 2.5 6.5 7.5 | Dois postes lado a lado, zoom pega os dois
+1727 R 2 0 8 7 | A foto original já é um close da fiação; base do poste não aparece
+1728 1.5 2 6.5 7
+1729 N | Sem poste na foto (rua e carros)
+1730 1.5 1 6.5 6.5
+1731 3.5 1 8.5 6.5
+1732 R 2 0 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+1733 R 1 0 6.5 6 | Vegetação encobre o poste
+1734 R 0 1.5 6.5 7 | Dois postes lado a lado, zoom pega os dois
+1735 1.5 1 6.5 6.5
+1736 R 1.5 1.5 7 6.5 | Foto original pequena; zoom com pouca nitidez
+1737 R 1 0 6.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+1738 R 2 1.5 8 6.5 | Foto original pequena; zoom com pouca nitidez
+1739 B | Foto muito borrada
+1740 2 0.5 7 6
+1741 R 2 0 7.5 6 | A foto original já é um close da fiação; base do poste não aparece
+1742 R 2 0 9 6 | Foto original pequena; zoom com pouca nitidez
+1743 R 1 0 6.5 6 | Poste encostado na fachada
+1744 R 3 0 6.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1745 R 3 1 8 6.5 | Poste encostado na fachada
+1746 R 1.5 0.5 7 7.5 | A foto original já é um close da fiação; base do poste não aparece
+1747 R 1 1 6.5 7 | Poste encostado na fachada
+1748 R 2.5 1 6 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1749 R 2.5 0 6 5.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1750 R 2.5 0 6.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1751 R 2 1 7.5 7.5 | A foto original já é um close da fiação; base do poste não aparece
+1752 1 0 6.5 6
+1753 2 1 7 6
+1754 3 1 8 6.5
+1755 R 1 1 7 6.5 | Foto original pequena; zoom com pouca nitidez
+1756 R 2 2 8 7.5 | Foto original pequena; zoom com pouca nitidez
+1757 R 1.5 1 7 7 | Foto original pequena; zoom com pouca nitidez
+1758 R 3 0 8.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+1759 1.5 0.5 6.5 6
+1760 R 1.5 0.5 7 7 | Poste encostado na fachada
+1761 R 2 1.5 8 7 | Foto original pequena; zoom com pouca nitidez
+1762 1 1.5 6.5 7.5
+1763 R 0.5 0 6.5 7 | A foto original já é um close da fiação; base do poste não aparece
+1764 R 1.5 0 7 7.5 | A foto original já é um close da fiação; base do poste não aparece
+1765 2 2.5 7 7.5
+1766 2 1.5 7 7
+1767 1.5 3.5 6.5 7.5
+1768 R 2 0.5 7.5 7.5 | A foto original já é um close da fiação; base do poste não aparece
+1769 R 4 0 7.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1770 R 1 0 6 6.5 | A foto original já é um close da fiação; base do poste não aparece
+1771 1.5 2 6.5 7.5
+1772 2 2.5 7 7.5
+1773 2.5 2 7.5 7
+1774 N | Sem poste na foto (estacionamento)
+1775 R 1 1.5 9 7 | Foto original pequena; zoom com pouca nitidez; Dois postes lado a lado, zoom pega os dois
+1776 R 1.5 2 6.5 7 | Poste com pouca fiação
+1777 1 0 6 6
+1778 1.5 0 6.5 6
+1779 R 1 1 7 6.5 | Foto original pequena; zoom com pouca nitidez
+1780 R 1 2.5 6.5 7 | Foto original pequena; zoom com pouca nitidez
+1781 R 1.5 0 7 6.5 | A foto original já é um close da fiação; base do poste não aparece
+1782 R 2 1 8 6 | Foto original pequena; zoom com pouca nitidez
+1783 1 0 6.5 6.5
+1784 R 1 0 6 6.5 | A foto original já é um close da fiação; base do poste não aparece
+1785 1.5 1 6.5 6.5
+1786 R 1.5 0.5 7 8.5 | A foto original já é um close da fiação; base do poste não aparece
+1787 R 1 0 6.5 7 | A foto original já é um close da fiação; base do poste não aparece
+1788 R 1 1 8.5 6 | Dois postes lado a lado, zoom pega os dois
+1789 R 1.5 0.5 7 7 | Poste encostado na fachada
+1790 R 3 0 6.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1791 R 2.5 0 6 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1792 R 1 0 7 7.5 | A foto original já é um close da fiação; base do poste não aparece
+1793 0.5 1.5 6 6.5
+1794 R 1.5 0 7 6.5 | Poste encostado na fachada
+1795 1.5 2 6.5 7
+1796 R 2 0 7 5 | Poste com pouca fiação
+1797 R 1 0.5 6.5 7 | A foto original já é um close da fiação; base do poste não aparece
+1798 1.5 0.5 6.5 7
+1799 R 1 2.5 6.5 8.5 | A foto original já é um close da fiação; base do poste não aparece
+1800 R 0 0 6 7.5 | A foto original já é um close da fiação; base do poste não aparece
+1801 R 1.5 0.5 7 7.5 | A foto original já é um close da fiação; base do poste não aparece
+1802 N | Foto da rua sem poste em destaque
+1803 R 1.5 0 7.5 7 | A foto original já é um close da fiação; base do poste não aparece
+1804 N | Foto da rua sem poste em destaque
+1805 R 2 0.5 8 7 | A foto original já é um close da fiação; base do poste não aparece
+1806 R 1 1 8 6.5 | Dois postes lado a lado, zoom pega os dois
+1807 N | Foto da rua sem poste em destaque
+1808 N | Foto da rua sem poste em destaque
+1809 N | Foto da rua sem poste em destaque
+1810 1 1.5 6.5 7
+1811 R 3 0.5 7 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1812 R 0.5 0 6.5 6 | Há um segundo poste ao lado; zoom feito no poste central
+1813 R 2 2.5 7.5 7.5 | Foto com pouca nitidez
+1814 R 4 0 9.5 5.5 | Poste no canto da foto
+1815 1.5 1.5 6.5 6.5
+1816 1.5 1.5 6.5 7
+1817 R 1.5 0 7 6 | Poste encostado na fachada
+1818 R 1.5 0 7 6 | Poste encostado na fachada
+1819 2.5 2.5 7.5 7.5
+1820 R 2 1.5 8 7 | Foto com pouca nitidez
+1821 R 3 0 6 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1822 R 2 1 8 6.5 | Dois postes lado a lado, zoom pega os dois
+1823 R 2 0 9 7 | Dois postes lado a lado, zoom pega os dois; Vegetação encobre o poste
+1824 R 0.5 1.5 7 8 | Vegetação encobre o poste
+1825 R 2 3 7.5 8.5 | A foto original já é um close da fiação; base do poste não aparece
+1826 1.5 2 6.5 7.5
+1827 2 2 7.5 7
+1828 R 1.5 2.5 6.5 7 | Poste com pouca fiação
+1829 R 2 1.5 7.5 7 | Vegetação encobre o poste
+1830 R 0.5 3 5.5 8 | Poste com pouca fiação
+1831 1 2 6 6.5
+1832 R 3.5 0 7 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1833 B | Foto muito borrada
+1834 1.5 1 6.5 6
+1835 R 1 0 6 6 | A foto original já é um close da fiação; base do poste não aparece
+1836 R 2 1 8 7.5 | A foto original já é um close da fiação; base do poste não aparece
+1837 1 0 6 5.5
+1838 1 2 6 6.5
+1839 1.5 0.5 7 6.5
+1840 R 1 1.5 6 6.5 | Poste com pouca fiação
+1841 R 1.5 0.5 7 7 | Poste encostado na fachada
+1842 1.5 0 7 6
+1843 1 0.5 6 6
+1844 R 3 2.5 8 7 | Poste com pouca fiação
+1845 2 1.5 7 6.5
+1846 1 1 6 7
+1847 R 2 0.5 8 8 | A foto original já é um close da fiação; base do poste não aparece
+1848 N | Sem poste na foto (fachada)
+1849 R 2.5 0 7.5 5.5 | Vegetação encobre o poste
+1850 1 1.5 6 6.5
+1851 2 0 7 6
+1852 R 2 2.5 7 7 | Poste com pouca fiação
+1853 N | Foto da rua sem poste em destaque
+1854 1.5 1 6.5 6
+1855 R 1 0 6 6 | Poste com pouca fiação
+1856 1.5 0 7 5.5
+1857 R 3 0 6.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1858 R 1.5 1 7 7.5 | A foto original já é um close da fiação; base do poste não aparece
+1859 R 3 0 7 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1860 R 3 0 7 5.5 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1861 1 0.5 6.5 6
+1862 1 0.5 6 6
+1863 R 1.5 0 7 6 | Poste encostado na fachada
+1864 R 1.5 0 7 7 | A foto original já é um close da fiação; base do poste não aparece
+1865 R 3 0 7 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1866 R 2 2 7 7 | Poste encostado na fachada
+1867 2 1 7 6
+1868 R 1.5 0 6.5 5.5 | Poste com pouca fiação
+1869 B | Foto muito borrada
+1870 2.5 2 7.5 7
+1871 2 2 7 7
+1872 1.5 0 7 6.5
+1873 1.5 0.5 6.5 6
+1874 1 0.5 6 6
+1875 R 0 0.5 4.5 6 | A foto original já é um close da fiação; base do poste não aparece
+1876 R 1 1.5 6 6.5 | Poste com pouca fiação
+1877 0.5 0 6 6
+1878 1.5 1 6.5 6.5
+1879 1 0.5 6 6
+1880 R 0.5 1 6.5 8 | A foto original já é um close da fiação; base do poste não aparece
+1881 R 3.5 0 7 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1882 1.5 2.5 6.5 7
+1883 R 1.5 0 6.5 5.5 | Vegetação encobre o poste
+1884 1.5 0 6.5 5.5
+1885 1.5 2 6.5 7
+1886 2 0.5 7 6
+1887 1 1.5 6 6.5
+1888 2.5 1.5 7.5 7
+1889 R 2 0.5 7.5 8.5 | A foto original já é um close da fiação; base do poste não aparece
+1890 R 3 0 6.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1891 R 2 0 7 6 | Poste encostado na fachada
+1892 2 2 7 7
+1893 2.5 1.5 7.5 7
+1894 1.5 0.5 6.5 6.5
+1895 R 0.5 3 5.5 7.5 | Vegetação encobre o poste
+1896 1.5 0 6.5 5.5
+1897 1 1.5 6 6.5
+1898 R 3 0 6.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1899 2 3 7 7.5
+1900 R 3 0 6.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1901 R 3.5 0 7 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1902 1 2.5 6 7
+1903 R 1 1.5 6 7 | Vegetação encobre o poste
+1904 N | Foto da rua sem poste em destaque
+1905 N | Foto da rua sem poste em destaque
+1906 R 3 0 6.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1907 R 1.5 0 7 7 | A foto original já é um close da fiação; base do poste não aparece
+1908 R 1.5 1.5 6.5 7 | Vegetação encobre o poste
+1909 R 2.5 0.5 8 8 | A foto original já é um close da fiação; base do poste não aparece
+1910 1.5 2 6.5 7
+1911 R 2.5 3 7.5 8 | Poste com pouca fiação
+1912 2 2 7 7
+1913 R 1.5 0 6.5 6 | Poste encostado na fachada
+1914 2.5 1 7.5 6
+1915 2.5 0.5 7.5 6
+1916 1.5 0 6.5 6
+1917 N | Foto da rua sem poste em destaque
+1918 1.5 0 7 6
+1919 2 1.5 7 6.5
+1920 R 3.5 0 6.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Vegetação encobre o poste
+1921 R 3 1 7 7 | Vegetação encobre o poste; foto escura e com pouca nitidez
+1922 1.5 0 6.5 5
+1923 R 2 0 7.5 5.5 | Vegetação encobre o poste
+1924 R 1 0.5 6 6 | Poste com pouca fiação
+1925 2 0.5 7 6.5
+1926 3 2.5 8 7
+1927 R 3.5 0.5 6.5 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1928 1.5 3 6.5 8
+1929 R 1 0 6 5.5 | Vegetação encobre o poste
+1930 1.5 0 6.5 5.5
+1931 2 2.5 7 7.5
+1932 R 3.5 0 7 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1933 R 3.5 0 7 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1934 R 1 2 6.5 6.5 | Poste encostado na fachada
+1935 R 3.5 2 9.5 7.5 | Poste inclinado
+1936 R 2 0.5 7.5 6.5 | A foto original já é um close da fiação; base do poste não aparece
+1937 0 0.5 5.5 6
+1938 R 1.5 2 7 7 | Foto com pouca nitidez
+1939 2 0 7.5 5.5
+1940 1 1 6 6
+1941 R 0.5 0 6 6 | Poste encostado na fachada
+1942 R 1 0 6 6 | Poste encostado na fachada
+1943 R 2.5 0 7.5 5 | Poste com pouca fiação
+1944 1 1 6.5 6.5
+1945 1 1.5 6 7
