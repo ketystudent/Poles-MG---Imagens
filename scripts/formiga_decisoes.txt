@@ -1478,3 +1478,123 @@
 1477 R 5 0 10 6 | Poste encostado na fachada
 1478 4 0 9 6
 1479 R 2.75 0 6.25 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1480 R 1.5 0 6.5 6 | Poste encostado na fachada
+1481 R 2.3 0 7.3 6 | Poste encostado na fachada
+1482 R 2.75 0 6.25 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1483 R 1.8 0 6.8 6 | Foto com pouca nitidez
+1484 R 1.3 0 6.3 6 | Poste com pouca fiação; Foto com pouca nitidez
+1485 R 1.3 0 6.3 6 | Poste com pouca fiação
+1486 1.5 0 6.5 6
+1487 1.3 0 6.3 6
+1488 1.3 0 6.3 6
+1489 R 2.8 0 7.8 6 | Poste encostado na fachada; Poste com pouca fiação
+1490 R 2.75 0 6.25 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1491 R 2.55 0 6.05 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste com pouca fiação
+1492 R 1.3 0 6.3 6 | Poste com pouca fiação
+1493 B | Foto muito borrada
+1494 R 1.5 0 6.5 6 | Foto original pequena; zoom com pouca nitidez
+1495 1 0 6 6
+1496 R 1 0 6 6 | Poste com pouca fiação
+1497 2 0 7 6
+1498 R 1.3 0 6.3 6 | Poste com pouca fiação
+1499 1.3 0 6.3 6
+1500 R 1 0 6 6 | Foto com pouca nitidez
+1501 R 1.3 0 6.3 6 | Poste com pouca fiação; Foto com pouca nitidez
+1502 R 1.8 0 6.8 6 | Foto com pouca nitidez
+1503 B | Foto muito borrada
+1504 R 1.8 0 6.8 6 | Poste com pouca fiação; Foto com pouca nitidez
+1505 R 1.3 0 6.3 6 | Poste com pouca fiação
+1506 1.3 0 6.3 6
+1507 R 3 0 8 6 | Poste encostado na fachada
+1508 B | Foto muito borrada
+1509 B | Foto muito borrada
+1510 1.3 0 6.3 6
+1511 R 1.3 0 6.3 6 | Foto com pouca nitidez
+1512 R 2.75 0 6.25 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1513 1.8 0 6.8 6
+1514 R 1.3 0 6.3 6 | Poste com pouca fiação
+1515 B | Foto muito borrada
+1516 1.3 0 6.3 6
+1517 R 1.3 0 6.3 6 | Poste com pouca fiação; Foto com pouca nitidez
+1518 R 2.55 0 6.05 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1519 R 2.75 0 6.25 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste com pouca fiação
+1520 R 1.3 0 6.3 6 | Poste encostado na fachada
+1521 R 1.5 0 6.5 6 | Poste com pouca fiação; Foto com pouca nitidez
+1522 R 1.3 0 6.3 6 | Foto com pouca nitidez
+1523 0.5 0 5.5 6
+1524 R 0.8 0 5.8 6 | Foto com pouca nitidez
+1525 R 1.5 0 6.5 6 | Poste com pouca fiação
+1526 1.3 0 6.3 6
+1527 R 1 0 6 6 | Poste encostado na fachada
+1528 R 1.5 0 6.5 6 | Poste encostado na fachada
+1529 N | Sem poste em destaque (fachada)
+1530 B | Foto muito borrada
+1531 R 1.3 0 6.3 6 | Poste encostado na fachada
+1532 R 1 0 6 6 | Poste encostado na fachada
+1533 1.8 0 6.8 6
+1534 R 2.25 0 5.75 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1535 B | Foto muito borrada
+1536 R 1.5 0 6.5 6 | Poste encostado na fachada
+1537 R 1.3 0 6.3 6 | Poste encostado na fachada
+1538 R 1.3 0 6.3 6 | Poste com pouca fiação
+1539 B | Foto muito borrada
+1540 1 0 6 6
+1541 R 1.3 0 6.3 6 | Poste encostado na fachada
+1542 1 0 6 6
+1543 R 1 0 6 6 | Poste com pouca fiação
+1544 B | Foto muito borrada
+1545 R 1.3 1 6.3 6.5 | Poste com pouca fiação
+1546 R 1 0 6 6 | Poste com pouca fiação
+1547 R 1.3 0 6.3 6 | Poste encostado na fachada
+1548 1 0 6 6
+1549 R 1.3 0 6.3 6 | Poste com pouca fiação
+1550 B | Foto muito borrada
+1551 R 1.3 0 6.3 6 | Poste encostado na fachada
+1552 R 1 0 6 6 | Poste encostado na fachada
+1553 R 1.3 0 6.3 6 | Poste encostado na fachada
+1554 R 1 0 6 6 | Poste com pouca fiação
+1555 B | Foto muito borrada
+1556 B | Foto muito borrada
+1557 1.5 0 6.5 6
+1558 R 2 0 7 6 | Poste encostado na fachada; Poste com pouca fiação
+1559 R 2 0 7 6 | Poste com pouca fiação; Foto com pouca nitidez
+1560 1.3 0 6.3 6
+1561 B | Foto muito borrada
+1562 R 0.8 0 5.8 6 | Poste encostado na fachada; Poste com pouca fiação
+1563 R 0.8 0 5.8 6 | Poste encostado na fachada; Foto com pouca nitidez
+1564 B | Foto muito borrada
+1565 R 1.3 0 6.3 6 | Poste encostado na fachada
+1566 R 1.3 0 6.3 6 | Foto com pouca nitidez
+1567 R 1 0 6 6 | Poste encostado na fachada
+1568 2 0 7 6
+1569 B | Foto muito borrada
+1570 B | Foto muito borrada
+1571 R 0 0 5 6 | Poste encostado na fachada
+1572 R 0 0 5 6 | Poste no canto da foto; Poste com pouca fiação
+1573 1.8 0 6.8 6
+1574 R 2.75 0 6.25 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1575 B | Foto muito borrada
+1576 B | Foto muito borrada
+1577 B | Foto muito borrada
+1578 R 1.3 0 6.3 6 | Poste com pouca fiação
+1579 R 1.3 0 6.3 6 | Poste com pouca fiação
+1580 B | Foto muito borrada
+1581 R 1 0 6 6 | Poste com pouca fiação
+1582 R 2.5 0 7.5 6 | Poste encostado na fachada
+1583 R 0.8 0 5.8 6 | Foto com pouca nitidez
+1584 B | Foto muito borrada
+1585 B | Foto muito borrada
+1586 B | Foto muito borrada
+1587 B | Foto muito borrada
+1588 R 2.55 0 6.05 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+1589 R 1.5 0 6.5 6 | Poste com pouca fiação; Foto com pouca nitidez
+1590 B | Foto muito borrada
+1591 R 5 0 10 6 | Poste no canto da foto; Poste encostado na fachada
+1592 1.3 0 6.3 6
+1593 R 1.3 0 6.3 6 | Poste com pouca fiação
+1594 R 2.75 0 6.25 6 | Foto horizontal com poste distante; equipamentos pouco visíveis; Poste com pouca fiação
+1595 3.5 0 8.5 6
+1596 1 0 6 6
+1597 R 0 0 5 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+1598 1.8 0 6.8 6
+1599 R 0 0 5 6 | Poste no canto da foto; Poste com pouca fiação; Poste inclinado
