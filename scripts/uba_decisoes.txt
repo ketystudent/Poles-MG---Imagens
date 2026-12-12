@@ -1,0 +1,445 @@
+0 R 1.1 0 6.1 5 | Poste encostado na fachada
+1 1.5 0 6.5 5
+2 R 1.1 1 6.1 6 | Poste encostado na fachada
+3 R 4.7 0 9.7 5 | Poste encostado na fachada
+5 1.5 1 6.5 6
+6 B | Foto muito borrada
+7 R 2.9 0 7.9 5 | Poste encostado na fachada
+8 1.9 0 6.9 5
+9 R 0.7 0 5.7 5 | Poste encostado na fachada
+10 R 2.1 1 7.1 6 | Poste encostado na fachada
+11 R 0.9 0 5.9 5 | Poste encostado na fachada
+12 R 0.7 0 5.7 5 | Poste encostado na fachada
+13 B | Foto muito borrada
+14 R 0.7 0 5.7 5 | Poste encostado na fachada
+15 R 1.5 0 6.5 5 | Poste encostado na fachada
+16 R 1.5 0 6.5 5 | Poste encostado na fachada
+18 1.9 0 6.9 5
+19 R 1.5 0 6.5 5 | Poste encostado na fachada
+20 R 0 0 5 5 | Poste no canto da foto; Foto com pouca nitidez
+21 R 2.5 0 7.5 5 | Poste encostado na fachada
+22 R 0.9 0 5.9 5 | Poste encostado na fachada
+23 1.5 1 6.5 6
+24 B | Foto muito borrada
+25 R 1.3 0 6.3 5 | Vegetação encobre o poste
+27 B | Foto muito borrada
+28 B | Foto muito borrada
+29 R 0.9 0 5.9 5 | Poste encostado na fachada
+30 R 0.1 0 5.1 5 | Poste encostado na fachada
+31 R 1.5 0 6.5 5 | Poste encostado na fachada
+32 R 0.9 0 5.9 5 | Poste encostado na fachada
+33 R 2.9 0 7.9 5 | Vegetação encobre o poste
+34 B | Foto muito borrada
+35 B | Foto muito borrada
+36 R 0.9 0 5.9 5 | Vegetação encobre o poste
+37 R 1.9 0 6.9 5 | Poste encostado na fachada
+38 R 1.1 0 6.1 5 | Vegetação encobre o poste
+39 2.5 0 7.5 5
+40 1.3 1 6.3 6
+41 R 1.5 0 6.5 5 | Poste encostado na fachada
+42 1.1 0 6.1 5
+43 B | Foto muito borrada
+44 B | Foto muito borrada
+45 B | Foto muito borrada
+46 R 2.5 0 7.5 5 | Poste encostado na fachada
+47 2.9 0 7.9 5
+48 R 1.1 0 6.1 5 | Poste encostado na fachada
+49 R 0.3 0 5.3 5 | Poste encostado na fachada
+50 R 1.3 0 6.3 5 | Poste encostado na fachada
+51 R 1.1 0 6.1 5 | Poste encostado na fachada
+52 B | Foto muito borrada
+53 1.9 0 6.9 5
+54 R 0.9 0 5.9 5 | Poste encostado na fachada
+55 0.9 0 5.9 5
+56 R 1.1 0 6.1 5 | Poste encostado na fachada
+57 R 0 0 5 5 | Poste encostado na fachada
+58 R 1.7 0 6.7 5 | Vegetação encobre o poste
+59 B | Foto muito borrada
+4 4 2 5.8 7
+26 3.8 1 5.6 6
+17 4.3 0 6.1 4
+62 4 0 5.8 5
+98 4 0 5.8 5
+146 4 0 5.8 5
+160 3.8 0 5.6 5
+165 3.7 0 5.5 5
+184 3.8 1 5.6 6
+191 3.4 2 5.2 7
+202 R 4.1 0 5.9 5 | Poste encostado na fachada
+205 4 0 5.8 5
+208 4 0 5.8 5
+220 R 4.2 0 6 5 | Há um segundo poste ao lado; zoom feito no poste central
+236 3.9 0 5.7 5
+261 3.9 0 5.7 5
+265 3.9 0 5.7 5
+266 R 4.1 0 5.9 5 | Poste encostado na fachada
+271 R 3.9 0 5.7 5 | Poste encostado na fachada
+286 R 4.1 0 5.9 5 | Poste encostado na fachada
+291 R 4 0 5.8 5 | Poste encostado na fachada
+294 4.1 0 5.9 5
+305 3.7 0 5.5 5
+313 R 4.1 0 5.9 5 | Poste encostado na fachada
+316 4.2 0 6 5
+340 R 4 0 5.8 5 | Poste encostado na fachada
+342 R 4.1 0 5.9 5 | Poste encostado na fachada
+352 R 4.3 0 6.1 5 | Poste encostado na fachada
+364 R 4.1 0 5.9 5 | Poste encostado na fachada
+397 4.3 1 6.1 6
+403 4.1 0 5.9 5
+416 R 3.9 0 5.7 5 | Poste com pouca fiação
+419 4 0 5.8 5
+458 4 0 5.8 5
+488 R 3.9 0 5.7 5 | Poste encostado na fachada
+532 R 4 0 5.8 5 | Poste encostado na fachada
+533 4.2 0 6 5
+546 4.2 0 6 5
+552 R 4.2 0 6 5 | Poste encostado na fachada
+576 R 4.1 0 5.9 5 | Poste encostado na fachada
+577 R 4.1 0 5.9 5 | Poste encostado na fachada
+578 4.2 0 6 5
+598 4 0 5.8 5
+609 R 5.1 0 6.9 5 | Poste com pouca fiação
+610 4 0 5.8 5
+614 3.9 1 5.7 6
+625 4 0 5.8 5
+644 R 4 0 5.8 5 | Poste encostado na fachada
+672 R 3.5 0 5.3 5 | Poste com pouca fiação
+681 R 4.5 0 6.3 5 | Poste encostado na fachada; Poste com pouca fiação
+688 R 4 0 5.8 5 | Poste com pouca fiação
+689 R 4 0 5.8 5 | Poste com pouca fiação
+708 3.9 0 5.7 5
+711 4.1 1 5.9 6
+777 R 4 0 5.8 5 | Poste encostado na fachada
+856 4 0 5.8 5
+867 R 3.9 0 5.7 5 | Poste encostado na fachada
+870 R 4 0 5.8 5 | Poste encostado na fachada
+882 R 4.2 0 6 5 | Poste encostado na fachada
+890 R 4.4 0 6.2 5 | Poste encostado na fachada
+892 4.4 1 6.2 6
+906 3.9 1 5.7 6
+916 R 4.6 0 6.4 5 | Poste encostado na fachada
+917 R 4.3 1 6.1 6 | Vegetação encobre o poste; Poste com pouca fiação
+919 4.2 0 6 5
+922 4.7 0 6.5 5
+929 6 0 7.8 5
+934 3.8 1 5.6 6
+935 4.4 0 6.2 5
+939 R 3.7 1 5.5 6 | Poste encostado na fachada
+950 R 4 0 5.8 5 | Poste encostado na fachada
+965 4.2 1 6 6
+966 5.6 1 7.4 6
+971 R 3.1 0 4.9 5 | Poste encostado na fachada
+998 2.7 1 4.5 6
+1028 4.7 1 6.5 6
+1030 4.1 0 5.9 5
+1031 4.1 1 5.9 6
+1034 4.3 0 6.1 5
+1042 R 6.1 1 7.9 6 | Vegetação encobre o poste
+1044 4.7 0 6.5 5
+1066 6 1 7.8 6
+1074 R 3.8 2 5.6 7 | Poste com pouca fiação
+1078 4.5 0 6.3 5
+1090 R 6.3 0 8.1 5 | Poste encostado na fachada
+1091 R 4.1 0 5.9 5 | Poste encostado na fachada
+1105 R 4.5 0 6.3 5 | Vegetação encobre o poste; Poste com pouca fiação
+1115 4.5 1 6.3 6
+1116 R 4.1 0 5.9 5 | Poste encostado na fachada
+1120 R 4.1 0 5.9 5 | Poste com pouca fiação
+1127 3.6 0 5.4 5
+1133 4.2 0 6 5
+1137 R 4 0 5.8 5 | Dois postes lado a lado, zoom pega os dois
+1152 3.8 1 5.6 6
+1174 R 4.3 0 6.1 5 | Poste encostado na fachada
+1181 R 4.1 0 5.9 5 | Poste com pouca fiação
+1208 4.2 0 6 5
+1209 R 4.1 0 5.9 5 | Poste encostado na fachada
+1237 4.2 0 6 5
+1241 4 0 5.8 5
+1255 4.2 1 6 6
+1276 R 4 1 5.8 6 | Poste com pouca fiação
+1292 R 4.4 0 6.2 5 | Poste com pouca fiação
+1295 R 3.9 2 5.7 7 | Poste com pouca fiação
+1307 4.2 0 6 5
+1311 4 0 5.8 5
+1316 R 4 0 5.8 5 | Vegetação encobre o poste; Poste com pouca fiação
+1332 4.7 0 6.5 5
+1334 4 0 5.8 5
+1352 3.9 1 5.7 6
+1355 3.6 0 5.4 5
+1365 R 4.3 2 6.1 7 | Vegetação encobre o poste
+1387 4.3 0 6.1 5
+1398 R 4.1 0 5.9 5 | Poste com pouca fiação
+1413 4.3 0 6.1 5
+1415 4.8 1 6.6 6
+1420 R 3.9 1 5.7 6 | Foto com pouca nitidez
+1421 R 3.9 2 5.7 7 | Foto com pouca nitidez; Poste com pouca fiação
+1424 3.8 1 5.6 6
+1425 5.1 2 6.9 7
+1426 3.6 0 5.4 5
+1427 4.3 0 6.1 5
+1429 3.9 0 5.7 5
+1446 4.2 0 6 5
+1452 4.1 0 5.9 5
+1463 R 3.9 1 5.7 6 | Poste com pouca fiação
+1464 4.2 0 6 5
+1467 4.1 0 5.9 5
+1480 3.9 0 5.7 5
+1486 4.9 0 6.7 5
+1489 R 3.7 0 5.5 5 | Poste encostado na fachada
+1493 4.7 1 6.5 6
+1507 4.2 1 6 6
+1510 R 3.7 0 5.5 5 | Poste encostado na fachada
+1517 4.3 1 6.1 6
+1524 3.9 1 5.7 6
+1534 4.2 1 6 6
+1545 4.1 0 5.9 5
+1560 3.9 1 5.7 6
+1568 R 4.2 0 6 5 | Poste encostado na fachada
+1569 R 4.5 0 6.3 5 | Poste encostado na fachada
+1578 4.6 0 6.4 5
+1584 4.1 0 5.9 5
+1595 R 4.1 1 5.9 6 | Vegetação encobre o poste
+1596 R 4.2 0 6 5 | Poste encostado na fachada
+1598 R 4.1 0 5.9 5 | Poste encostado na fachada
+1599 4 0 5.8 5
+1602 R 3.8 1 5.6 6 | Vegetação encobre o poste
+1609 4 0 5.8 5
+1610 4.3 0 6.1 5
+1615 4.3 1 6.1 6
+1621 4 1 5.8 6
+1622 R 4.2 1 6 6 | Dois postes lado a lado, zoom pega os dois
+1623 3.7 1 5.5 6
+1625 4.3 0 6.1 5
+1636 R 4.3 0 6.1 5 | Dois postes lado a lado, zoom pega os dois
+1637 R 3.4 0 5.2 5 | Poste encostado na fachada
+1646 R 4.2 2 6 7 | Poste com pouca fiação
+1653 R 4.2 2 6 7 | Poste encostado na fachada
+1654 R 4.1 0 5.9 5 | Poste com pouca fiação
+1655 R 3.9 0 5.7 5 | Poste encostado na fachada
+1657 4 0 5.8 5
+1669 R 4.2 0 6 5 | Poste encostado na fachada
+1705 R 4.3 0 6.1 5 | Dois postes lado a lado, zoom pega os dois
+1713 4.1 0 5.9 5
+1725 R 3.7 0 5.5 5 | Poste encostado na fachada
+1734 R 3.3 1 5.1 6 | Dois postes lado a lado, zoom pega os dois
+60 B | Foto muito borrada
+61 R 0.8 0 5.8 6 | Poste encostado na fachada
+63 2.1 0 7.1 6
+64 B | Foto muito borrada
+65 B | Foto muito borrada
+66 R 0.8 0 5.8 6 | Poste encostado na fachada; Foto com pouca nitidez
+67 2.5 0 7.5 6
+68 R 1.3 0 6.3 6 | Poste encostado na fachada
+69 1.3 0 6.3 6
+70 R 1.4 0 6.4 6 | Poste encostado na fachada
+71 R 3.7 0 8.7 6 | Poste encostado na fachada
+72 2.1 0 7.1 6
+73 2.4 0 7.4 6
+74 2.3 0 7.3 6
+75 B | Foto muito borrada
+76 R 1.1 0 6.1 6 | Poste encostado na fachada
+77 B | Foto muito borrada
+78 0.9 0 5.9 6
+79 R 1.3 0 6.3 6 | Foto com pouca nitidez
+80 R 2.2 0 7.2 6 | Poste encostado na fachada
+81 B | Foto muito borrada
+82 B | Foto muito borrada
+83 B | Foto muito borrada
+84 B | Foto muito borrada
+85 0.4 0 5.4 6
+86 B | Foto muito borrada
+87 B | Foto muito borrada
+88 R 1.5 0 6.5 6 | Vegetação encobre o poste
+89 0.9 0 5.9 6
+90 R 1.1 0 6.1 6 | Poste encostado na fachada
+91 1.7 0 6.7 6
+92 R 1.6 0 6.6 6 | Poste encostado na fachada
+93 1.1 0 6.1 6
+94 1 0 6 6
+95 R 1.2 0 6.2 6 | Poste encostado na fachada
+96 R 1.5 0 6.5 6 | Poste encostado na fachada
+97 0.9 0 5.9 6
+99 1.6 0 6.6 6
+100 R 1.1 0 6.1 6 | Poste encostado na fachada
+101 1.2 0 6.2 6
+102 1.5 0 6.5 6
+103 R 0.8 0 5.8 6 | Poste encostado na fachada
+104 R 0.9 0 5.9 6 | Poste encostado na fachada
+105 R 1.1 0 6.1 6 | Poste encostado na fachada
+106 R 0.9 0 5.9 6 | Poste encostado na fachada
+107 R 1.3 0 6.3 6 | Poste encostado na fachada
+108 B | Foto muito borrada
+109 B | Foto muito borrada
+110 B | Foto muito borrada
+111 B | Foto muito borrada
+112 B | Foto muito borrada
+113 2.3 0 7.3 6
+114 1.8 0 6.8 6
+115 2.3 0 7.3 6
+116 B | Foto muito borrada
+117 B | Foto muito borrada
+118 B | Foto muito borrada
+119 R 2.4 0 7.4 6 | Poste encostado na fachada
+120 R 1.6 0 6.6 6 | Vegetação encobre o poste
+121 R 0.9 0 5.9 6 | Poste encostado na fachada
+122 R 1.2 0 6.2 6 | Poste encostado na fachada
+123 1.9 0 6.9 6
+124 R 0.7 0 5.7 6 | Poste encostado na fachada
+125 R 0.3 0 5.3 6 | Poste encostado na fachada
+126 R 1.3 0 6.3 6 | Há um segundo poste ao lado; zoom feito no poste central
+127 R 0.9 0 5.9 6 | Poste encostado na fachada
+128 0.9 0 5.9 6
+129 B | Foto muito borrada
+130 R 5 0 10 6 | Poste no canto da foto
+131 R 0 0 5 6 | Poste encostado na fachada
+132 R 1.5 0 6.5 6 | Poste encostado na fachada
+133 R 5 0 10 6 | Poste no canto da foto
+134 1 0 6 6
+135 0.7 0 5.7 6
+136 0.9 0 5.9 6
+137 R 5 0 10 6 | Vegetação encobre o poste
+138 2.8 0 7.8 6
+139 R 1.1 0 6.1 6 | Vegetação encobre o poste
+140 0.8 0 5.8 6
+141 R 0.9 0 5.9 6 | Vegetação encobre o poste
+142 R 1 0 6 6 | Poste encostado na fachada
+143 1.6 0 6.6 6
+144 1.3 0 6.3 6
+145 R 1.5 0 6.5 6 | Poste encostado na fachada
+147 2.7 0 7.7 6
+148 R 1.5 0 6.5 6 | Poste encostado na fachada
+149 R 1.9 0 6.9 6 | Poste encostado na fachada
+150 R 1.2 0 6.2 6 | Poste encostado na fachada
+151 R 0 0 5 6 | Poste encostado na fachada; Poste no canto da foto
+152 R 1.1 0 6.1 6 | Poste encostado na fachada
+153 R 0.9 0 5.9 6 | Poste encostado na fachada
+154 R 0.6 0 5.6 6 | Poste encostado na fachada; Há um segundo poste ao lado; zoom feito no poste central
+155 R 1.5 0 6.5 6 | Poste encostado na fachada
+156 R 0.7 0 5.7 6 | Poste encostado na fachada
+157 R 1.3 0 6.3 6 | Há um segundo poste ao lado; zoom feito no poste central
+158 4.3 0 9.3 6
+159 R 1.4 0 6.4 6 | Poste encostado na fachada
+161 R 3 0 10 6 | Dois postes lado a lado, zoom pega os dois
+162 1.1 0 6.1 6
+163 R 2.9 0 7.9 6 | Poste encostado na fachada
+164 R 0.6 0 5.6 6 | Poste encostado na fachada
+166 R 0 0 5 6 | Poste encostado na fachada; Poste no canto da foto
+167 R 2.2 0 7.2 6 | Poste encostado na fachada
+168 R 0.5 0 5.5 6 | Poste encostado na fachada
+169 R 1.9 0 6.9 6 | Poste encostado na fachada
+170 1.3 0 6.3 6
+171 R 0 0 5 6 | Poste no canto da foto
+172 R 1.7 0 6.7 6 | Poste encostado na fachada
+173 1.3 0 6.3 6
+174 1.7 0 6.7 6
+175 R 5 0 10 6 | Poste no canto da foto
+176 R 2.2 0 7.2 6 | Poste encostado na fachada
+177 1.1 0 6.1 6
+178 R 1.2 0 6.2 6 | Poste encostado na fachada
+179 R 2.1 0 7.1 6 | Poste encostado na fachada
+180 R 1.5 0 6.5 6 | Poste encostado na fachada
+181 0.6 0 5.6 6
+182 R 2.7 0 7.7 6 | Poste encostado na fachada
+183 1.4 0 6.4 6
+185 R 1.1 0 6.1 6 | Poste encostado na fachada
+186 R 1.7 0 6.7 6 | Poste encostado na fachada
+187 R 2.8 0 7.8 6 | Poste encostado na fachada
+188 R 0.8 0 5.8 6 | Foto com pouca nitidez
+189 B | Foto muito borrada
+190 R 2.5 0 7.5 6 | Poste encostado na fachada
+192 R 1.8 0 6.8 6 | Poste encostado na fachada
+193 R 2.1 0 7.1 6 | Poste encostado na fachada
+194 2.1 0 7.1 6
+195 R 0.7 0 5.7 6 | Poste encostado na fachada
+196 1.3 0 6.3 6
+197 R 1.2 0 6.2 6 | Poste encostado na fachada
+198 3.5 0 8.5 6
+199 R 0.9 0 5.9 6 | Poste encostado na fachada
+200 R 3.5 0 8.5 6 | Poste encostado na fachada
+201 1.3 0 6.3 6
+203 R 1.1 0 6.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+204 1.4 0 6.4 6
+206 R 1.9 0 6.9 6 | Poste encostado na fachada
+207 1.6 0 6.6 6
+209 R 1.4 0 6.4 6 | Poste encostado na fachada
+210 R 1.7 0 6.7 6 | Poste encostado na fachada
+211 R 2.4 0 7.4 6 | Poste encostado na fachada
+212 1.8 0 6.8 6
+213 1.3 0 6.3 6
+214 R 0 0 5 6 | Poste encostado na fachada
+215 R 0 0 5 6 | Poste encostado na fachada
+216 R 5 0 10 6 | Poste encostado na fachada; Poste no canto da foto
+217 B | Foto muito borrada
+218 1.1 0 6.1 6
+219 R 0.7 0 5.7 6 | Poste encostado na fachada
+221 R 0.9 0 5.9 6 | Poste encostado na fachada
+222 R 1.7 0 6.7 6 | Poste encostado na fachada
+223 1 0 6 6
+224 R 0.5 0 5.5 6 | Vegetação encobre o poste; Poste com pouca fiação
+225 R 1.5 0 6.5 6 | Vegetação encobre o poste
+226 R 0.8 0 5.8 6 | Poste encostado na fachada
+227 R 0.9 0 5.9 6 | Poste encostado na fachada
+228 1.3 0 6.3 6
+229 1.3 0 6.3 6
+230 R 2.1 0 7.1 6 | Poste com pouca fiação
+231 R 1.1 0 6.1 6 | Poste encostado na fachada
+232 R 0.9 0 5.9 6 | Poste encostado na fachada
+233 R 1.2 0 6.2 6 | Poste encostado na fachada
+234 R 1.4 0 6.4 6 | Poste encostado na fachada
+235 R 3.3 0 8.3 6 | Poste encostado na fachada
+237 R 1.7 0 6.7 6 | Poste encostado na fachada
+238 R 1.2 0 6.2 6 | Poste encostado na fachada
+239 R 1.3 0 6.3 6 | Poste encostado na fachada
+240 R 0.9 0 5.9 6 | Poste encostado na fachada
+241 R 2.5 0 7.5 6 | Poste encostado na fachada; Poste com pouca fiação
+242 R 1.7 0 6.7 6 | Poste com pouca fiação
+243 R 1.1 0 6.1 6 | Poste encostado na fachada
+244 R 1.4 0 6.4 6 | Vegetação encobre o poste; Poste com pouca fiação
+245 R 1.1 0 6.1 6 | Poste encostado na fachada; Há um segundo poste ao lado; zoom feito no poste central
+246 R 0.3 0 5.3 6 | Poste encostado na fachada
+247 R 1.1 0 6.1 6 | Poste encostado na fachada
+248 1.6 0 6.6 6
+249 R 1 0 6 6 | Poste encostado na fachada
+250 R 0.9 0 5.9 6 | Poste encostado na fachada
+251 R 0.7 0 5.7 6 | Poste encostado na fachada
+252 R 2.9 0 7.9 6 | Poste encostado na fachada
+253 1.3 0 6.3 6
+254 R 0.9 0 5.9 6 | Poste encostado na fachada
+255 2.3 0 7.3 6
+256 R 0.9 0 5.9 6 | Vegetação encobre o poste
+257 0.7 0 5.7 6
+258 0.9 0 5.9 6
+259 R 1 0 6 6 | Poste com pouca fiação
+260 1.5 0 6.5 6
+262 R 0.9 0 5.9 6 | Poste encostado na fachada
+263 R 0.8 0 5.8 6 | Poste encostado na fachada
+264 R 2.1 0 7.1 6 | Poste encostado na fachada
+267 R 1.5 0 6.5 6 | Poste encostado na fachada
+268 R 0.9 0 5.9 6 | Poste encostado na fachada
+269 R 1.5 0 6.5 6 | Poste encostado na fachada
+270 R 0.9 0 5.9 6 | Vegetação encobre o poste
+272 R 1.3 0 6.3 6 | Poste encostado na fachada
+273 R 5 0 10 6 | Poste encostado na fachada; Poste no canto da foto
+274 R 1.3 0 6.3 6 | Poste encostado na fachada
+275 1.1 0 6.1 6
+276 R 3.1 0 8.1 6 | Poste encostado na fachada
+277 R 1.9 0 6.9 6 | Poste encostado na fachada
+278 R 1.1 0 6.1 6 | Poste encostado na fachada
+279 R 0 0 5 6 | Poste encostado na fachada; Poste no canto da foto
+280 1.3 0 6.3 6
+281 1.4 0 6.4 6
+282 1 0 6 6
+283 R 0.1 0 5.1 6 | Poste encostado na fachada
+284 R 5 0 10 6 | Poste encostado na fachada
+285 0.9 0 5.9 6
+287 R 0.7 0 5.7 6 | Poste encostado na fachada
+288 R 1.4 0 6.4 6 | Poste encostado na fachada
+289 1.3 0 6.3 6
+290 R 0.9 0 5.9 6 | Poste encostado na fachada
+292 R 1.1 0 6.1 6 | Poste encostado na fachada
+293 R 0 0 5 6 | Poste encostado na fachada; Há um segundo poste ao lado; zoom feito no poste central
+295 1.3 0 6.3 6
+296 1.4 0 6.4 6
+297 R 2.1 0 7.1 6 | Poste encostado na fachada
+298 R 0.7 0 5.7 6 | Poste encostado na fachada
+299 R 1.1 0 6.1 6 | Vegetação encobre o poste
