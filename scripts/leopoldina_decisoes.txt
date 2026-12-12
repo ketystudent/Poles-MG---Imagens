@@ -1,0 +1,400 @@
+0 0.7 2 5.7 6
+1 1.5 1 6.5 8
+2 1.7 1 6.7 6
+3 R 1.5 4 6.5 8 | Poste com pouca fiação
+4 R 1.7 3 6.7 7 | Poste com pouca fiação
+5 R 2.3 4 9.3 9 | Dois postes lado a lado, zoom pega os dois
+6 R 1.8 2 6.8 9 | Poste encostado na fachada
+7 2.1 2 7.1 7
+8 1.3 3 6.3 9
+9 1.5 4 6.5 8
+10 R 1.7 2 6.7 6 | Vegetação encobre o poste
+11 2.1 3 7.1 8
+12 2 4 7 8
+13 1.8 2 6.8 8
+14 R 1.8 2 6.8 7 | Poste encostado na fachada
+15 1.1 1 6.1 6
+16 2 0 7 6
+17 R 1.8 2 6.8 7 | A foto original já é um close da fiação; base do poste não aparece
+18 1.3 3 6.3 7
+19 R 1.8 3 6.8 7 | Vegetação encobre o poste; Poste com pouca fiação
+20 R 1.1 0 6.1 6 | A foto original já é um close da fiação; base do poste não aparece
+21 1.4 2 6.4 6
+22 1.3 3 6.3 7
+23 R 1.7 2 6.7 6 | Poste com pouca fiação
+24 R 0.5 3 5.5 7 | Poste com pouca fiação
+25 2.1 3 7.1 8
+26 0.7 3 5.7 7
+27 R 1.8 4 6.8 9 | Poste com pouca fiação
+28 R 1.3 1 6.3 6 | Poste com pouca fiação
+29 R 1.3 3 6.3 8 | Há um segundo poste ao lado; zoom feito no poste central
+30 1.5 2 6.5 8
+31 R 1.8 3 6.8 8 | Poste encostado na fachada
+32 R 1.8 2 6.8 7 | Poste encostado na fachada
+33 1.3 2 6.3 8
+34 R 1.5 3 6.5 8 | Poste com pouca fiação
+35 0.5 1 5.5 7
+36 2.5 2 7.5 7
+37 1.8 3 6.8 7
+38 1.5 3 6.5 7
+39 1.4 1 6.4 7
+40 1.2 2 6.2 7
+41 R 1.9 2 6.9 7 | Vegetação encobre o poste
+42 1.1 2 6.1 7
+43 1.3 1 6.3 6
+44 R 1.5 1 6.5 7 | Poste encostado na fachada
+45 R 1.3 3 6.3 7 | Vegetação encobre o poste
+46 1.8 1 6.8 6
+47 3.5 2 8.5 8
+48 2 3 7 7
+49 1.7 2 6.7 7
+50 1.3 1 6.3 6
+51 1.5 1 6.5 6
+52 2.1 3 7.1 8
+53 R 2.1 2 7.1 6 | Vegetação encobre o poste
+54 0.9 2 5.9 7
+55 0.7 2 5.7 8
+56 R 1.6 2 6.6 8 | Poste encostado na fachada
+57 R 1.8 3 6.8 7 | Poste com pouca fiação
+58 1.4 3 6.4 7
+59 0.9 3 5.9 7
+60 1.1 4 6.1 9
+61 R 1.5 0 6.5 6 | Poste encostado na fachada
+62 1.1 3 6.1 7
+63 R 0.8 1 5.8 6 | Poste inclinado
+64 1.8 1 6.8 6
+65 R 1.5 2 6.5 6 | Vegetação encobre o poste
+66 R 2 2 7 7 | Vegetação encobre o poste
+67 1 1 6 6
+68 1.3 3 6.3 7
+69 0.8 3 5.8 8
+70 1.6 3 6.6 8
+71 1.8 2 6.8 7
+72 R 2.1 1 7.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+73 R 2 1 7 7 | Poste encostado na fachada
+74 1.2 3 6.2 8
+75 R 1.8 3 6.8 7 | Poste com pouca fiação
+76 2.1 3 7.1 7
+77 R 0.3 3 5.3 7 | Poste com pouca fiação; Vegetação encobre o poste
+78 0.9 3 5.9 7
+79 0.7 4 5.7 9
+80 R 1.5 4 6.5 9 | Poste com pouca fiação
+81 0.3 1 5.3 6
+82 1.3 2 6.3 6
+83 R 1.3 1 6.3 6 | Poste com pouca fiação
+84 1.5 4 6.5 9
+85 R 2 1 7 6 | A foto original já é um close da fiação; base do poste não aparece
+86 R 2 0 7 6 | Poste com pouca fiação; Vegetação encobre o poste
+87 1.8 1 6.8 7
+88 R 1.7 0 6.7 6 | Poste encostado na fachada
+89 1.8 2 6.8 7
+90 1.6 2 6.6 7
+91 1.5 2 6.5 7
+92 1.3 3 6.3 7
+93 R 1.3 1 6.3 6 | Poste encostado na fachada
+94 1.7 1 6.7 6
+95 1.5 3 6.5 8
+96 R 1.3 3 6.3 8 | Poste encostado na fachada
+97 2.1 3 7.1 7
+98 1.7 3 6.7 9
+99 1.9 4 6.9 8
+100 1.3 2 6.3 7
+101 R 1.3 3 6.3 7 | Vegetação encobre o poste
+102 R 4 1 9 6 | Poste no canto da foto; Poste encostado na fachada
+103 R 1.5 3 6.5 8 | Poste com pouca fiação
+104 2.1 2 7.1 8
+105 1.5 1 6.5 6
+106 1.5 1 6.5 6
+107 R 1.5 2 6.5 7 | Poste com pouca fiação
+108 2.1 2 7.1 8
+109 1 1 6 7
+110 1.7 2 6.7 7
+111 1.3 2 6.3 7
+112 1.8 3 6.8 7
+113 2.3 2 7.3 7
+114 R 1.8 1 6.8 7 | Poste encostado na fachada
+115 R 1.5 2 8.5 8 | Dois postes lado a lado, zoom pega os dois
+116 3.8 3 8.8 8
+117 2.3 3 7.3 8
+118 1.2 3 6.2 7
+119 2 2 7 7
+120 R 1.8 1 6.8 6 | Poste com pouca fiação; Poste encostado na fachada
+121 R 1.7 1 6.7 6 | Poste com pouca fiação; Vegetação encobre o poste
+122 R 1.9 0 6.9 6 | Poste encostado na fachada
+123 R 1.3 2 6.3 7 | Há um segundo poste ao lado; zoom feito no poste central
+124 R 2.5 0 7.5 6 | Poste encostado na fachada
+125 R 0.1 1 5.1 6 | Vegetação encobre o poste; Poste com pouca fiação
+126 1.3 3 6.3 8
+127 0.9 3 5.9 8
+128 R 0.8 1 5.8 6 | Poste encostado na fachada
+129 R 2 1 7 6 | Vegetação encobre o poste
+130 R 0.8 3 5.8 7 | Poste com pouca fiação
+131 1.3 3 6.3 8
+132 R 2.8 2 7.8 7 | Poste encostado na fachada
+133 R 2.5 1 7.5 7 | A foto original já é um close da fiação; base do poste não aparece
+134 2 2 7 7
+135 R 1.5 2 6.5 8 | A foto original já é um close da fiação; base do poste não aparece
+136 2 1 7 7
+137 R 2.3 3 7.3 7 | Poste com pouca fiação
+138 R 1.3 1 6.3 8 | A foto original já é um close da fiação; base do poste não aparece
+139 R 2 0 7 6 | Vegetação encobre o poste
+140 R 4.1 1 9.1 6 | Vegetação encobre o poste
+141 R 1.8 3 6.8 8 | Há um segundo poste ao lado; zoom feito no poste central
+142 1.5 2 6.5 7
+143 R 1.3 3 6.3 8 | Há um segundo poste ao lado; zoom feito no poste central
+144 R 1.3 1 6.3 7 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+145 1.6 2 6.6 7
+146 R 1.4 1 6.4 6 | Poste encostado na fachada
+147 1.5 3 6.5 7
+148 R 1.2 3 6.2 7 | Poste com pouca fiação
+149 R 2.3 1 7.3 6 | Vegetação encobre o poste
+150 R 0.2 2 5.2 7 | Vegetação encobre o poste; Foto com pouca nitidez
+151 R 2.7 1 7.7 6 | A foto original já é um close da fiação; base do poste não aparece; Vegetação encobre o poste
+152 R 1.9 2 6.9 7 | Poste com pouca fiação
+153 R 1.5 1 6.5 6 | A foto original já é um close da fiação; base do poste não aparece; Poste encostado na fachada
+154 R 1 1 6 6 | Poste encostado na fachada
+155 1.1 1 6.1 6
+156 R 0.9 1 5.9 7 | A foto original já é um close da fiação; base do poste não aparece
+157 R 1 3 6 8 | Poste encostado na fachada
+158 R 1.7 3 6.7 7 | Poste encostado na fachada
+159 R 1.8 1 6.8 7 | Poste encostado na fachada
+160 R 1.5 2 6.5 7 | Poste encostado na fachada
+161 R 0.7 0 5.7 6 | Poste encostado na fachada
+162 R 2.8 0 7.8 6 | Poste encostado na fachada
+163 R 0.9 0 5.9 6 | Poste encostado na fachada
+164 2.1 1 7.1 6
+165 R 1.2 3 6.2 7 | Poste com pouca fiação
+166 R 1.5 2 6.5 7 | Há um segundo poste ao lado; zoom feito no poste central
+167 R 2.8 2 7.8 7 | Poste encostado na fachada
+168 1.6 1 6.6 6
+169 R 1.7 2 6.7 7 | Poste encostado na fachada
+170 R 1.2 2 6.2 7 | Poste com pouca fiação
+171 R 2.5 1 7.5 6 | Vegetação encobre o poste
+172 R 1.1 2 6.1 6 | Vegetação encobre o poste; Poste com pouca fiação
+173 1.7 1 6.7 6
+174 R 1.5 2 6.5 7 | Poste encostado na fachada
+175 R 1.7 3 6.7 8 | Poste encostado na fachada
+176 1.7 2 6.7 7
+177 2.5 3 7.5 8
+178 1.3 2 6.3 8
+179 1.3 2 6.3 7
+180 1.3 1 6.3 6
+181 2 1 7 6
+182 R 1.7 2 6.7 7 | Poste com pouca fiação
+183 R 1.5 2 6.5 6 | Vegetação encobre o poste
+184 1.7 2 6.7 7
+185 R 2.3 3 7.3 7 | Poste com pouca fiação
+186 R 1.5 1 6.5 6 | Há um segundo poste ao lado; zoom feito no poste central
+187 R 0.5 1 5.5 6 | Há um segundo poste ao lado; zoom feito no poste central
+188 R 2.1 1 7.1 6 | Vegetação encobre o poste
+189 1.8 2 6.8 7
+190 R 2.3 2 7.3 6 | Vegetação encobre o poste
+191 1.7 2 6.7 7
+192 R 0.8 3 5.8 7 | Poste com pouca fiação
+193 R 1.7 4 6.7 8 | Poste com pouca fiação
+194 R 1.9 3 6.9 7 | Poste com pouca fiação; Vegetação encobre o poste
+195 R 1.3 4 6.3 8 | Poste com pouca fiação
+196 R 0.9 1 5.9 6 | Vegetação encobre o poste; Poste com pouca fiação
+197 N | Poste encoberto pela vegetação
+198 1.8 1 6.8 6
+199 R 1.5 1 6.5 6 | Poste encostado na fachada
+200 R 3.45 0 6.95 6 | Foto horizontal com poste distante; equipamentos pouco visíveis
+201 1.7 2 6.7 7
+202 1.1 1 6.1 6
+203 R 2.3 1 7.3 6 | Poste encostado na fachada
+204 R 0.9 1 5.9 6 | Poste com pouca fiação
+205 1.8 2 6.8 7
+206 R 2.8 1 7.8 6 | Poste no canto da foto; Poste encostado na fachada; Vegetação encobre o poste
+207 R 2 1 7 6 | Vegetação encobre o poste
+208 2 1 7 6
+209 1.9 1 6.9 6
+210 R 1.9 2 6.9 7 | Poste encostado na fachada
+211 1.3 2 6.3 7
+212 1.5 2 6.5 8
+213 2 3 7 8
+214 1.7 1 6.7 6
+215 R 1.5 2 6.5 7 | Poste encostado na fachada
+216 1.1 2 6.1 7
+217 1.5 3 6.5 8
+218 1.3 3 6.3 8
+219 R 1.3 3 6.3 9 | Poste encostado na fachada
+220 R 1.5 1 6.5 7 | Poste encostado na fachada
+221 1.8 0 6.8 6
+222 R 1.5 1 6.5 6 | Vegetação encobre o poste
+223 1.3 2 6.3 7
+224 0.3 1 5.3 6
+225 R 1.6 2 6.6 7 | Vegetação encobre o poste
+226 R 1 3 6 7 | Poste com pouca fiação
+227 1.7 3 6.7 8
+228 1.3 3 6.3 8
+229 R 1.4 2 6.4 7 | Vegetação encobre o poste
+230 2.1 2 7.1 7
+231 1.1 2 6.1 7
+232 R 5 0 10 6 | Poste no canto da foto; Poste com pouca fiação; Poste encostado na fachada
+233 R 0.9 0 5.9 6 | Poste encostado na fachada
+234 0.8 2 5.8 7
+235 2.5 0 7.5 6
+236 2.1 2 7.1 7
+237 R 2.8 0 7.8 6 | Há um segundo poste ao lado; zoom feito no poste central
+238 1.3 2 6.3 7
+239 1.7 2 6.7 7
+240 R 1.5 0 6.5 6 | Poste encostado na fachada
+241 2 3 7 8
+242 R 5 1 10 6 | Poste no canto da foto; Poste encostado na fachada
+243 R 3 0 8 6 | Poste encostado na fachada
+244 1 4 6 8
+245 R 0.9 0 5.9 6 | Poste encostado na fachada
+246 R 3.1 2 8.1 7 | Poste com pouca fiação; Poste inclinado
+247 1.3 2 6.3 7
+248 R 5 2 10 7 | Poste no canto da foto; Poste encostado na fachada
+249 R 2.5 2 7.5 7 | Poste com pouca fiação; Poste inclinado
+250 1 2 6 7
+251 1.8 2 6.8 7
+252 R 3 3 8 8 | Poste com pouca fiação
+253 R 1.9 1 6.9 6 | Poste encostado na fachada
+254 R 1.7 1 6.7 6 | Poste encostado na fachada
+255 R 2.5 4 7.5 8 | Poste com pouca fiação
+256 R 1.8 3 6.8 7 | Vegetação encobre o poste
+257 R 2.3 1 7.3 6 | Poste com pouca fiação
+258 1.7 3 6.7 7
+259 R 0.9 2 5.9 7 | Há um segundo poste ao lado; zoom feito no poste central
+260 1.3 2 6.3 6
+261 R 2.7 1 7.7 6 | Vegetação encobre o poste
+262 R 1.8 2 6.8 6 | Vegetação encobre o poste; Poste com pouca fiação
+263 R 1.3 2 6.3 7 | Poste com pouca fiação
+264 R 0.7 2 5.7 6 | Vegetação encobre o poste
+265 R 0.7 3 5.7 7 | Vegetação encobre o poste; Poste com pouca fiação
+266 R 1.8 2 6.8 8 | A foto original já é um close da fiação; base do poste não aparece
+267 1 2 6 7
+268 R 0 1 5 6 | Poste encostado na fachada; Poste no canto da foto
+269 R 1.7 1 6.7 6 | Vegetação encobre o poste
+270 1.3 2 6.3 7
+271 1.8 2 6.8 7
+272 R 1.9 1 6.9 6 | Vegetação encobre o poste
+273 N | Poste encoberto pela vegetação
+274 R 2.2 1 7.2 6 | Poste encostado na fachada
+275 2.5 3 7.5 8
+276 1.3 3 6.3 8
+277 R 1.8 3 6.8 7 | Vegetação encobre o poste; Poste com pouca fiação
+278 R 2 3 7 7 | Vegetação encobre o poste
+279 R 1.7 3 6.7 7 | Vegetação encobre o poste
+280 R 3 2 8 8 | Poste inclinado; Poste encostado na fachada
+281 1.8 0 6.8 6
+282 R 0 1 5 6 | Poste no canto da foto
+283 2.3 1 7.3 6
+284 1.3 1 6.3 6
+285 1.5 1 6.5 6
+286 R 2 3 7 8 | Poste encostado na fachada
+287 R 1.3 2 6.3 7 | Poste encostado na fachada
+288 1.3 3 6.3 7
+289 R 0.2 1 5.2 6 | Vegetação encobre o poste
+290 0.3 1 5.3 6
+291 R 1.8 1 6.8 6 | Poste encostado na fachada
+292 R 2.3 2 7.3 6 | Poste com pouca fiação
+293 R 0.8 1 5.8 6 | Poste encostado na fachada; Poste com pouca fiação
+294 R 2.5 1 7.5 6 | Poste encostado na fachada
+295 R 1.3 3 6.3 8 | Vegetação encobre o poste; Poste com pouca fiação
+296 1.1 2 6.1 7
+297 R 1.7 2 6.7 7 | Poste encostado na fachada
+298 1.1 2 6.1 7
+299 R 0.3 1 5.3 6 | Vegetação encobre o poste
+300 1.1 1 6.1 6
+301 1.5 2 6.5 7
+302 1.6 1 6.6 6
+303 R 1.3 1 6.3 6 | Poste encostado na fachada
+304 0.9 2 5.9 7
+305 R 2.5 1 7.5 6 | Poste com pouca fiação; Poste encostado na fachada
+306 R 1.9 1 6.9 6 | Poste encostado na fachada
+307 3 2 8 7
+308 1.1 3 6.1 8
+309 1.9 2 6.9 7
+310 R 1.9 1 6.9 7 | Poste encostado na fachada
+311 2.3 1 7.3 6
+312 0.9 2 5.9 7
+313 1.3 1 6.3 6
+314 R 1.8 2 6.8 7 | Poste com pouca fiação
+315 R 1.3 2 6.3 7 | Poste encostado na fachada
+316 R 0.9 3 5.9 7 | Poste encostado na fachada
+317 R 1.9 3 6.9 7 | Poste com pouca fiação
+318 R 1.4 2 6.4 7 | Poste com pouca fiação
+319 R 1.8 2 6.8 7 | Poste encostado na fachada
+320 R 1.8 2 6.8 7 | Poste encostado na fachada
+321 R 1.5 1 6.5 6 | Vegetação encobre o poste
+322 2.1 1 7.1 6
+323 R 1.5 2 6.5 6 | Vegetação encobre o poste; Poste com pouca fiação
+324 1.8 1 6.8 6
+325 1.1 1 6.1 7
+326 R 1.3 3 6.3 7 | Vegetação encobre o poste
+327 1.3 1 6.3 6
+328 R 0.4 2 5.4 7 | Vegetação encobre o poste
+329 2 1 7 6
+330 R 0.9 3 5.9 7 | Poste com pouca fiação
+331 R 1.8 1 6.8 6 | Vegetação encobre o poste
+332 R 2.8 1 7.8 6 | Vegetação encobre o poste
+333 1.5 2 6.5 7
+334 R 1.3 2 6.3 7 | Poste encostado na fachada
+335 R 2.5 4 7.5 8 | Poste com pouca fiação
+336 R 2.5 0 7.5 5 | Vegetação encobre o poste
+337 R 0.4 3 5.4 7 | Vegetação encobre o poste; Poste com pouca fiação
+338 R 2.1 3 7.1 8 | Poste com pouca fiação; Poste inclinado
+339 R 1.3 3 6.3 8 | Poste encostado na fachada
+340 R 1.5 1 6.5 6 | Poste encostado na fachada
+341 R 1.7 1 6.7 7 | Poste encostado na fachada
+342 0.8 2 5.8 7
+343 1.3 1 6.3 6
+344 R 2 1 7 6 | Poste encostado na fachada
+345 R 0.8 1 5.8 6 | Vegetação encobre o poste
+346 R 1.5 2 6.5 7 | Poste encostado na fachada
+347 R 1.1 2 6.1 7 | Vegetação encobre o poste
+348 R 1.2 1 6.2 6 | A foto original já é um close da fiação; base do poste não aparece
+349 1.3 2 6.3 7
+350 R 1.3 2 6.3 7 | Poste encostado na fachada; Poste com pouca fiação
+351 R 1.7 2 6.7 7 | Poste encostado na fachada
+352 R 1.8 1 6.8 7 | A foto original já é um close da fiação; base do poste não aparece
+353 2 2 7 7
+354 1.5 2 6.5 7
+355 0.9 2 5.9 7
+356 R 1.6 3 6.6 8 | Poste com pouca fiação
+357 R 3.5 2 8.5 7 | Poste encostado na fachada
+358 R 1.5 2 6.5 7 | Poste encostado na fachada
+359 R 0.9 2 5.9 6 | Poste com pouca fiação
+360 R 1.3 2 6.3 7 | Poste encostado na fachada; Vegetação encobre o poste
+361 1.7 1 6.7 6
+362 R 1.8 2 6.8 7 | Poste encostado na fachada
+363 R 5 0 10 6 | Poste no canto da foto
+364 R 1.8 1 6.8 6 | Poste encostado na fachada
+365 R 0.8 2 5.8 7 | Poste encostado na fachada
+366 R 1.9 2 6.9 7 | Poste encostado na fachada; Vegetação encobre o poste
+367 1.7 2 6.7 7
+368 R 1.3 2 6.3 7 | Poste encostado na fachada
+369 R 0.9 1 5.9 6 | Poste encostado na fachada
+370 1.6 2 6.6 7
+371 1.8 3 6.8 7
+372 N | Poste encoberto pela vegetação
+373 1.7 1 6.7 6
+374 2 2 7 7
+375 1 2 6 7
+376 0.7 3 5.7 7
+377 R 1.1 3 6.1 8 | Poste com pouca fiação
+378 1.5 2 6.5 7
+379 R 1.8 3 6.8 7 | Poste com pouca fiação
+380 0.9 1 5.9 6
+381 R 1 1 6 6 | Vegetação encobre o poste
+382 R 1.5 1 6.5 6 | Vegetação encobre o poste
+383 1.6 1 6.6 6
+384 R 2 1 7 6 | Poste encostado na fachada
+385 1.7 3 6.7 7
+386 R 3.6 1 8.6 6 | Poste encostado na fachada
+387 1.5 1 6.5 6
+388 0.9 3 5.9 8
+389 R 2.7 1 7.7 6 | Poste com pouca fiação
+390 R 4.3 3 9.3 8 | Poste encostado na fachada
+391 R 3 2 8 7 | Poste encostado na fachada
+392 R 1.1 2 6.1 7 | Poste encostado na fachada
+393 2 2 7 7
+394 1.3 3 6.3 7
+395 R 1.3 0 6.3 5 | Vegetação encobre o poste
+396 N | Poste encoberto pela vegetação
+397 R 1.5 1 6.5 7 | A foto original já é um close da fiação; base do poste não aparece
+398 2.3 1 7.3 7
+399 R 2 2 7 7 | Poste com pouca fiação; Há um segundo poste ao lado; zoom feito no poste central
