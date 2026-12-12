@@ -3,8 +3,8 @@
 decisoes.txt — uma linha por foto (índice da ordem de revisão):
   IDX X0 Y0 X1 Y1 [| observação]   -> zoom na caixa (coordenadas em décimos da foto, 0–10)
   IDX R X0 Y0 X1 Y1 | observação    -> gera, mas marca "Revisar"
-  IDX B [X0 Y0 X1 Y1] [| obs]         -> borrada: gera com zoom na caixa (ou no centro da foto)
-  IDX N [X0 Y0 X1 Y1] [| obs]         -> sem poste: gera com zoom na caixa (ou no centro da foto)
+  IDX B [| obs]                       -> borrada, não gera
+  IDX N [| obs]                       -> sem poste, não gera
 
 Uso: python3 aplicar.py PASTA_ORIGEM PASTA_SAIDA inv.json ordem.json decisoes.txt planilha.xlsx [filtro_prefixo]
 """
@@ -57,27 +57,19 @@ def painel_esquerdo(img, cx):
     return bg
 
 
-# zoom padrão (centro da foto) para fotos borradas / sem poste
-CAIXA_CENTRO_VERTICAL = [2.5, 1.5, 7.5, 6]
-CAIXA_CENTRO_HORIZONTAL = [3.5, 2, 6.5, 8]
-
-
-def caixa_zoom(box10, iw, ih):
-    box = [box10[0] * iw / 10, box10[1] * ih / 10, box10[2] * iw / 10, box10[3] * ih / 10]
-    return fit_box(box, iw, ih, RIGHT_W / H)
-
-
 def montar(src, dst, box10):
-    if (os.environ.get("PULAR_EXISTENTES") and os.path.exists(dst)) or not os.path.exists(src):
-        return  # já gerada, ou original não está mais na pasta
     img = Image.open(src).convert("RGB")
     iw, ih = img.size
-    zb = caixa_zoom(box10, iw, ih)
+    box = [box10[0] * iw / 10, box10[1] * ih / 10, box10[2] * iw / 10, box10[3] * ih / 10]
+    zb = fit_box(box, iw, ih, RIGHT_W / H)
+    if os.environ.get("PULAR_EXISTENTES") and os.path.exists(dst):
+        return zb
     canvas = Image.new("RGB", (W, H), "white")
     canvas.paste(painel_esquerdo(img, (zb[0] + zb[2]) / 2 / iw), (0, 0))
     canvas.paste(img.crop(zb).resize((RIGHT_W, H), Image.LANCZOS), (LEFT_W + GAP, 0))
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     canvas.save(dst, "JPEG", quality=85, optimize=True)
+    return zb
 
 
 def ler_decisoes(path):
@@ -116,22 +108,16 @@ def main():
         if outros_ids:
             notas.append("Foto idêntica a: " + ", ".join(outros_ids) + " (verificar se o ID está certo)")
         status, gerada = {"OK": "OK", "R": "Revisar", "B": "Borrada", "N": "Sem poste"}[kind], "Não"
-        if r.get("invalida"):  # arquivo vazio/corrompido: não há imagem para montar
-            linhas.append(["", "", os.path.basename(rel), status, "Não", "; ".join(notas)])
-            continue
-        if kind in ("B", "N") and len(box) != 4:
-            box = CAIXA_CENTRO_VERTICAL if r["h"] >= r["w"] else CAIXA_CENTRO_HORIZONTAL
-            notas.append("Montagem com zoom no centro da foto")
-        if not filtro or rel.startswith(filtro):
-            montar(os.path.join(src_root, rel), os.path.join(out_root, rel), box)
-            zb = caixa_zoom(box, r["w"], r["h"])
-            if kind in ("OK", "R") and zb[2] - zb[0] < MIN_ZOOM_PX:
-                notas.append(f"Foto original pequena ({r['w']}x{r['h']}): zoom com pouca nitidez")
+        if kind in ("OK", "R"):
+            if not filtro or rel.startswith(filtro):
+                zb = montar(os.path.join(src_root, rel), os.path.join(out_root, rel), box)
+                if zb[2] - zb[0] < MIN_ZOOM_PX:
+                    notas.append(f"Foto original pequena ({r['w']}x{r['h']}): zoom com pouca nitidez")
+                    status = "Revisar"
+                feitos += 1
+            gerada = "Sim"
+            if outros_ids and status == "OK":
                 status = "Revisar"
-            feitos += 1
-        gerada = "Sim"
-        if outros_ids and status == "OK":
-            status = "Revisar"
         partes = rel.split(os.sep)
         t, le = (partes[0], partes[1]) if len(partes) >= 3 else ("", "")
         linhas.append([t, le, os.path.basename(rel), status, gerada, "; ".join(notas)])
