@@ -4798,3 +4798,406 @@
 4797 1.9 0 6.9 6
 4798 0.9 0 5.9 6
 4799 2.1 0 7.1 6
+4800 2.1 0 7.1 6
+4801 2.3 0 7.3 6
+4802 1.5 0 6.5 6
+4803 1.3 0 6.3 6
+4804 R 1.3 0 6.3 6 | Poste encostado na fachada
+4805 1.5 1 6.5 7
+4806 R 1.1 0 6.1 6 | Poste encostado na fachada
+4807 1.7 0 6.7 6
+4808 R 1.3 0 6.3 6 | Poste encostado na fachada
+4809 R 0.5 0 5.5 6 | Poste encostado na fachada
+4810 0.5 0 5.5 6
+4811 1.7 0 6.7 6
+4812 1.5 0 6.5 6
+4813 1.3 0 6.3 6
+4814 1.5 1 6.5 7
+4815 0.9 0 5.9 6
+4816 2.1 0 7.1 6
+4817 2.1 0 7.1 6
+4818 1.5 0 6.5 6
+4819 1.5 0 6.5 6
+4820 2.1 0 7.1 6
+4821 1.5 0 6.5 6
+4822 2.9 0 7.9 6
+4823 2.5 0 7.5 6
+4824 R 1.5 0 6.5 6 | Poste encostado na fachada
+4825 2.1 0 7.1 6
+4826 1.5 0 6.5 6
+4827 2.1 0 7.1 6
+4828 1.3 0 6.3 6
+4829 1.3 0 6.3 6
+4830 1.7 0 6.7 6
+4831 1.9 0 6.9 6
+4832 2.1 0 7.1 6
+4833 0.1 0 5.1 6
+4834 2.5 0 7.5 6
+4835 1.5 1 6.5 7
+4836 1.3 0 6.3 6
+4837 R 1.9 0 6.9 6 | Há um segundo poste ao lado; zoom feito no poste central
+4838 R 0.5 0 5.5 6 | Vegetação encobre o poste
+4839 2.3 0 7.3 6
+4840 1.3 0 6.3 6
+4841 1.3 0 6.3 6
+4842 1.7 0 6.7 6
+4843 2.1 0 7.1 6
+4844 1.3 0 6.3 6
+4845 1.9 0 6.9 6
+4846 1.3 0 6.3 6
+4847 1.1 0 6.1 6
+4848 R 1.1 0 6.1 6 | Poste encostado na fachada
+4849 1.7 0 6.7 6
+4850 1.1 0 6.1 6
+4851 1.7 1 6.7 7
+4852 R 2.1 1 7.1 7 | Poste com pouca fiação
+4853 1.9 0 6.9 6
+4854 1.5 0 6.5 6
+4855 1.5 0 6.5 6
+4856 R 1.5 0 6.5 6 | Vegetação encobre o poste
+4857 0.9 0 5.9 6
+4858 N | Foto sem poste visível
+4859 1.5 0 6.5 6
+4860 1.7 0 6.7 6
+4861 2.3 0 7.3 6
+4862 1.9 0 6.9 6
+4863 1.3 0 6.3 6
+4864 1.9 0 6.9 6
+4865 1.7 0 6.7 6
+4866 2.5 0 7.5 6
+4867 1.9 0 6.9 6
+4868 1.3 0 6.3 6
+4869 1.3 1 6.3 7
+4870 1.3 1 6.3 7
+4871 1.9 0 6.9 6
+4872 1.5 0 6.5 6
+4873 2.3 0 7.3 6
+4874 1.9 0 6.9 6
+4875 1.7 0 6.7 6
+4876 1.9 0 6.9 6
+4877 2.3 0 7.3 6
+4878 1.9 0 6.9 6
+4879 1.9 0 6.9 6
+4880 R 0.9 0 5.9 6 | Poste com pouca fiação
+4881 1.3 0 6.3 6
+4882 1.7 0 6.7 6
+4883 1.3 0 6.3 6
+4884 2.1 0 7.1 6
+4885 1.3 0 6.3 6
+4886 1.9 0 6.9 6
+4887 1.9 0 6.9 6
+4888 1.9 0 6.9 6
+4889 2.5 0 7.5 6
+4890 1.9 0 6.9 6
+4891 1.3 0 6.3 6
+4892 2.9 0 7.9 6
+4893 0.9 0 5.9 6
+4894 1.9 0 6.9 6
+4895 1.9 0 6.9 6
+4896 R 1.3 1 6.3 7 | Poste com pouca fiação
+4897 R 1.9 1 6.9 7 | Poste com pouca fiação
+4898 2.9 0 7.9 6
+4899 0.9 0 5.9 6
+4900 R 0.5 0 5.5 6 | Poste encostado na fachada
+4901 1.5 0 6.5 6
+4902 1.5 0 6.5 6
+4903 1.1 0 6.1 6
+4904 1.7 0 6.7 6
+4905 1.1 0 6.1 6
+4906 1.5 0 6.5 6
+4907 1.5 0 6.5 6
+4908 2.1 0 7.1 6
+4909 1.3 0 6.3 6
+4910 R 2.1 0 7.1 6 | Poste encostado na fachada
+4911 1.5 0 6.5 6
+4912 1.3 0 6.3 6
+4913 1.3 0 6.3 6
+4914 2.1 0 7.1 6
+4915 1.5 0 6.5 6
+4916 R 1.9 0 6.9 6 | Há um segundo poste ao lado; zoom feito no poste central
+4917 1.9 0 6.9 6
+4918 2.3 0 7.3 6
+4919 2.3 0 7.3 6
+4920 1.5 0 6.5 6
+4921 1.5 0 6.5 6
+4922 0.3 0 5.3 6
+4923 2.1 0 7.1 6
+4924 2.3 0 7.3 6
+4925 1.5 0 6.5 6
+4926 1.9 0 6.9 6
+4927 1.3 0 6.3 6
+4928 2.1 0 7.1 6
+4929 1.3 0 6.3 6
+4930 R 3.1 1 8.1 7 | Poste com pouca fiação
+4931 2.1 0 7.1 6
+4932 1.5 1 6.5 7
+4933 R 0 0 7 6 | Dois postes lado a lado, zoom pega os dois
+4934 1.3 0 6.3 6
+4935 1.5 0 6.5 6
+4936 R 0.5 0 5.5 6 | Vegetação encobre o poste
+4937 2.1 0 7.1 6
+4938 1.3 0 6.3 6
+4939 B | Foto muito borrada
+4940 R 1.9 1 6.9 7 | Poste encostado na fachada
+4941 1.9 0 6.9 6
+4942 R 1.5 1 6.5 7 | Poste com pouca fiação
+4943 R 2.1 0 7.1 6 | Vegetação encobre o poste
+4944 R 1.9 0 6.9 6 | Poste encostado na fachada
+4945 R 1.5 1 6.5 7 | Poste com pouca fiação
+4946 1.3 0 6.3 6
+4947 R 2.1 1 7.1 7 | Poste com pouca fiação
+4948 1.7 1 6.7 7
+4949 2.3 0 7.3 6
+4950 R 2.1 2 7.1 8 | Poste com pouca fiação
+4951 1.7 1 6.7 7
+4952 2.1 0 7.1 6
+4953 1.7 0 6.7 6
+4954 N | Foto sem poste visível
+4955 2.1 1 7.1 7
+4956 1.3 0 6.3 6
+4957 2.1 0 7.1 6
+4958 R 1.3 1 6.3 7 | Poste com pouca fiação
+4959 1.9 0 6.9 6
+4960 1.3 0 6.3 6
+4961 R 1.9 0 6.9 6 | Vegetação encobre o poste
+4962 N | Foto sem poste visível
+4963 R 2.7 1 7.7 7 | Poste com pouca fiação
+4964 1.7 1 6.7 7
+4965 1.7 1 6.7 7
+4966 B | Foto muito borrada
+4967 1.3 1 6.3 7
+4968 R 2.1 0 7.1 6 | Vegetação encobre o poste
+4969 R 1.5 1 6.5 7 | Vegetação encobre o poste
+4970 4.1 1 9.1 7
+4971 R 2.3 0 7.3 6 | Vegetação encobre o poste
+4972 R 2.1 0 7.1 6 | Vegetação encobre o poste
+4973 R 2.7 0 7.7 6 | Vegetação encobre o poste
+4974 2.5 1 7.5 7
+4975 1.7 0 6.7 6
+4976 2.1 0 7.1 6
+4977 R 1.9 2 6.9 8 | Poste com pouca fiação
+4978 2.5 0 7.5 6
+4979 R 0.9 2 5.9 8 | Poste com pouca fiação
+4980 R 1.7 0 6.7 6 | Poste com pouca fiação
+4981 2.1 0 7.1 6
+4982 R 1.5 0 6.5 6 | Poste com pouca fiação
+4983 R 1.5 2 6.5 8 | Poste com pouca fiação
+4984 1.7 2 6.7 8
+4985 R 2.3 2 7.3 8 | Poste com pouca fiação
+4986 1.9 0 6.9 6
+4987 2.3 2 7.3 8
+4988 1.5 1 6.5 7
+4989 R 2.3 2 7.3 8 | Poste com pouca fiação
+4990 R 1.7 0 6.7 6 | Vegetação encobre o poste; Poste com pouca fiação
+4991 1.3 1 6.3 7
+4992 R 2.1 1 7.1 7 | Vegetação encobre o poste
+4993 1.9 1 6.9 7
+4994 2.1 1 7.1 7
+4995 R 2.1 0 7.1 6 | Vegetação encobre o poste
+4996 1.9 0 6.9 6
+4997 N | Foto sem poste visível
+4998 R 1.9 2 6.9 8 | Vegetação encobre o poste; Poste com pouca fiação
+4999 R 1.9 2 6.9 8 | Poste com pouca fiação
+5000 1.7 0 6.7 6
+5001 1.5 0 6.5 6
+5002 R 1.9 1 6.9 7 | Poste com pouca fiação
+5003 R 1.3 1 6.3 7 | Poste com pouca fiação
+5004 R 5 0 10 6 | Poste no canto da foto
+5005 R 1.5 1 6.5 7 | Vegetação encobre o poste
+5006 R 1.3 1 6.3 7 | Poste com pouca fiação
+5007 2.1 0 7.1 6
+5008 2.1 0 7.1 6
+5009 1.9 1 6.9 7
+5010 2.1 1 7.1 7
+5011 1.9 1 6.9 7
+5012 R 1.3 2 6.3 8 | Vegetação encobre o poste
+5013 R 1.9 1 6.9 7 | Poste com pouca fiação
+5014 1.9 0 6.9 6
+5015 R 1.9 1 6.9 7 | Poste com pouca fiação
+5016 0.9 1 5.9 7
+5017 R 1.5 1 6.5 7 | Poste com pouca fiação
+5018 1.5 1 6.5 7
+5019 1.7 0 6.7 6
+5020 2.1 0 7.1 6
+5021 1.3 0 6.3 6
+5022 2.1 0 7.1 6
+5023 1.3 0 6.3 6
+5024 B | Foto muito borrada
+5025 B | Foto muito borrada
+5026 B | Foto muito borrada
+5027 1.3 1 6.3 7
+5028 2.1 0 7.1 6
+5029 2.3 1 7.3 7
+5030 3.1 1 8.1 7
+5031 R 2.1 0 7.1 6 | Vegetação encobre o poste
+5032 1.9 1 6.9 7
+5033 2.1 1 7.1 7
+5034 1.1 0 6.1 6
+5035 R 2.1 2 7.1 8 | Poste com pouca fiação
+5036 R 1.9 1 6.9 7 | Vegetação encobre o poste
+5037 3.1 1 8.1 7
+5038 R 1.9 2 6.9 8 | Poste com pouca fiação
+5039 1.9 0 6.9 6
+5040 1.7 0 6.7 6
+5041 1.5 1 6.5 7
+5042 N | Foto sem poste visível
+5043 R 2.5 0 7.5 6 | Vegetação encobre o poste
+5044 R 0 0 5 6 | Poste no canto da foto
+5045 2.1 0 7.1 6
+5046 R 2.1 1 7.1 7 | Vegetação encobre o poste
+5047 3.9 1 8.9 7
+5048 2.1 1 7.1 7
+5049 1.5 1 6.5 7
+5050 R 1.3 1 6.3 7 | Poste com pouca fiação
+5051 2.9 1 7.9 7
+5052 1.9 1 6.9 7
+5053 R 2.1 1 7.1 7 | Poste com pouca fiação
+5054 R 1.9 1 6.9 7 | Há um segundo poste ao lado; zoom feito no poste central
+5055 R 2.1 0 7.1 6 | Vegetação encobre o poste
+5056 2.1 1 7.1 7
+5057 2.1 1 7.1 7
+5058 R 1.5 0 6.5 6 | Vegetação encobre o poste
+5059 R 1.9 0 6.9 6 | Vegetação encobre o poste
+5060 1.5 0 6.5 6
+5061 1.9 0 6.9 6
+5062 2.1 0 7.1 6
+5063 1.7 0 6.7 6
+5064 1.5 0 6.5 6
+5065 1.5 0 6.5 6
+5066 1.9 0 6.9 6
+5067 1.9 1 6.9 7
+5068 2.1 1 7.1 7
+5069 R 1.5 1 6.5 7 | Poste com pouca fiação
+5070 2.3 0 7.3 6
+5071 R 1.9 1 6.9 7 | Poste com pouca fiação
+5072 1.9 1 6.9 7
+5073 R 2.7 0 7.7 6 | Vegetação encobre o poste
+5074 B | Foto muito borrada
+5075 2.5 0 7.5 6
+5076 R 1.9 1 6.9 7 | Poste com pouca fiação
+5077 2.1 1 7.1 7
+5078 R 1.9 0 6.9 6 | Vegetação encobre o poste
+5079 R 2.1 1 7.1 7 | Vegetação encobre o poste
+5080 1.7 0 6.7 6
+5081 R 2.7 1 7.7 7 | Vegetação encobre o poste
+5082 1.7 1 6.7 7
+5083 R 1.3 0 6.3 6 | Vegetação encobre o poste; Poste com pouca fiação
+5084 1.5 0 6.5 6
+5085 R 1.9 1 6.9 7 | Vegetação encobre o poste
+5086 R 2.7 2 7.7 8 | Poste com pouca fiação
+5087 R 1.3 1 6.3 7 | Vegetação encobre o poste
+5088 R 1.9 2 6.9 8 | Poste com pouca fiação
+5089 R 2.3 1 7.3 7 | Vegetação encobre o poste
+5090 R 1.3 1 6.3 7 | Vegetação encobre o poste
+5091 2.3 1 7.3 7
+5092 2.1 1 7.1 7
+5093 1.7 1 6.7 7
+5094 2.3 1 7.3 7
+5095 R 1.3 2 6.3 8 | Poste com pouca fiação
+5096 2.1 1 7.1 7
+5097 2.1 2 7.1 8
+5098 N | Foto sem poste visível
+5099 1.9 1 6.9 7
+5100 R 2.1 0 7.1 6 | Vegetação encobre o poste; Poste com pouca fiação
+5101 2.1 1 7.1 7
+5102 2.1 0 7.1 6
+5103 R 2.3 0 7.3 6 | Vegetação encobre o poste; Poste com pouca fiação
+5104 N | Foto sem poste visível
+5105 R 1.7 1 6.7 7 | Vegetação encobre o poste
+5106 R 2.3 2 7.3 8 | Poste com pouca fiação
+5107 2.1 1 7.1 7
+5108 1.9 1 6.9 7
+5109 R 1.9 0 6.9 6 | Vegetação encobre o poste; Poste com pouca fiação
+5110 B | Foto muito borrada
+5111 R 1.9 2 6.9 8 | Poste com pouca fiação
+5112 N | Foto sem poste visível
+5113 1.9 1 6.9 7
+5114 R 1.5 0 6.5 6 | Vegetação encobre o poste; Poste com pouca fiação
+5115 R 2.1 1 7.1 7 | Vegetação encobre o poste
+5116 R 2.1 2 7.1 8 | Vegetação encobre o poste; Poste com pouca fiação
+5117 1.9 2 6.9 8
+5118 B | Foto muito borrada
+5119 B | Foto muito borrada
+5120 R 1.9 2 6.9 8 | Poste com pouca fiação
+5121 R 1.9 1 6.9 7 | Poste com pouca fiação
+5122 R 0.9 1 5.9 7 | Vegetação encobre o poste; Poste com pouca fiação
+5123 R 1.3 2 6.3 8 | Poste com pouca fiação
+5124 2.7 0 7.7 6
+5125 1.9 1 6.9 7
+5126 R 1.9 2 6.9 8 | Poste com pouca fiação
+5127 1.9 0 6.9 6
+5128 1.5 1 6.5 7
+5129 1.3 0 6.3 6
+5130 1.9 0 6.9 6
+5131 1.3 0 6.3 6
+5132 R 3.9 2 8.9 8 | Poste com pouca fiação
+5133 R 1.9 1 6.9 7 | Vegetação encobre o poste
+5134 R 5 1 10 7 | Vegetação encobre o poste; Poste com pouca fiação
+5135 R 1.3 2 6.3 8 | Poste com pouca fiação
+5136 R 1.7 2 6.7 8 | Poste com pouca fiação
+5137 1.9 1 6.9 7
+5138 R 1.7 1 6.7 7 | Vegetação encobre o poste
+5139 2.1 2 7.1 8
+5140 R 1.7 2 6.7 8 | Poste com pouca fiação
+5141 1.7 1 6.7 7
+5142 R 1.3 1 6.3 7 | Vegetação encobre o poste
+5143 R 1.9 2 6.9 8 | Poste com pouca fiação
+5144 R 1.9 2 6.9 8 | Vegetação encobre o poste; Poste com pouca fiação
+5145 1.9 0 6.9 6
+5146 R 1.9 0 6.9 6 | Poste encostado na fachada
+5147 2.1 0 7.1 6
+5148 B | Foto muito borrada
+5149 1.7 1 6.7 7
+5150 2.1 0 7.1 6
+5151 2.5 1 7.5 7
+5152 2.1 2 7.1 8
+5153 1.5 1 6.5 7
+5154 R 2.5 1 7.5 7 | Vegetação encobre o poste
+5155 R 1.7 2 6.7 8 | Poste com pouca fiação
+5156 R 2.3 1 7.3 7 | Vegetação encobre o poste
+5157 R 1.7 0 6.7 6 | Vegetação encobre o poste; Poste com pouca fiação
+5158 2.1 2 7.1 8
+5159 R 1.9 0 6.9 6 | Poste encostado na fachada
+5160 R 1.3 1 6.3 7 | Poste com pouca fiação
+5161 1.3 1 6.3 7
+5162 1.9 0 6.9 6
+5163 R 1.5 1 6.5 7 | Poste com pouca fiação
+5164 1.9 0 6.9 6
+5165 R 1.1 1 6.1 7 | Poste com pouca fiação
+5166 1.9 1 6.9 7
+5167 1.9 1 6.9 7
+5168 R 2.5 0 7.5 6 | Poste com pouca fiação
+5169 1.5 1 6.5 7
+5170 R 1.9 0 6.9 6 | Poste com pouca fiação
+5171 R 2.1 1 7.1 7 | Poste encostado na fachada
+5172 R 1.5 2 6.5 8 | Poste com pouca fiação
+5173 2.1 1 7.1 7
+5174 1.3 1 6.3 7
+5175 1.7 1 6.7 7
+5176 2.1 1 7.1 7
+5177 1.5 1 6.5 7
+5178 1.5 1 6.5 7
+5179 1.9 1 6.9 7
+5180 1.5 0 6.5 6
+5181 1.9 1 6.9 7
+5182 1.7 0 6.7 6
+5183 1.5 1 6.5 7
+5184 2.1 1 7.1 7
+5185 R 2.3 1 7.3 7 | Vegetação encobre o poste
+5186 R 2.1 1 7.1 7 | Vegetação encobre o poste
+5187 R 1.7 2 6.7 8 | Poste com pouca fiação
+5188 1.7 1 6.7 7
+5189 1.9 0 6.9 6
+5190 1.9 1 6.9 7
+5191 1.7 1 6.7 7
+5192 1.9 1 6.9 7
+5193 2.3 1 7.3 7
+5194 1.9 2 6.9 8
+5195 1.9 1 6.9 7
+5196 1.9 1 6.9 7
+5197 1.1 0 6.1 6
+5198 2.1 0 7.1 6
+5199 2.5 0 7.5 6
+5200 B | Foto muito borrada
+5201 B | Foto muito borrada
+5202 1.3 0 6.3 6
