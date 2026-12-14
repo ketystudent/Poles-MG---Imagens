@@ -3598,3 +3598,603 @@
 3597 2.1 0 7.1 6
 3598 R 2.1 0 7.1 6 | Poste encostado na fachada
 3599 R 5 0 10 6 | Poste no canto da foto; Poste encostado na fachada
+3600 R 5 0 10 6 | Poste no canto da foto
+3601 R 2.1 0 7.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+3602 R 0.9 0 5.9 6 | Poste encostado na fachada
+3603 1.3 0 6.3 6
+3604 R 0.7 0 5.7 6 | Poste encostado na fachada
+3605 1.3 0 6.3 6
+3606 R 2.3 0 7.3 6 | Poste encostado na fachada
+3607 N | Foto de rua sem poste em destaque
+3608 R 3.1 0 8.1 6 | Poste encostado na fachada
+3609 0.1 0 5.1 6
+3610 1.7 0 6.7 6
+3611 R 2.1 0 7.1 6 | Poste encostado na fachada
+3612 2.9 0 7.9 6
+3613 2.9 0 7.9 6
+3614 1.3 0 6.3 6
+3615 2.9 0 7.9 6
+3616 1.7 0 6.7 6
+3617 R 0.9 0 5.9 6 | Poste encostado na fachada
+3618 R 1.3 0 6.3 6 | Poste encostado na fachada
+3619 R 2.3 0 7.3 6 | Poste encostado na fachada
+3620 R 0.5 0 5.5 6 | Poste encostado na fachada
+3621 R 5 0 10 6 | Poste no canto da foto; Poste encostado na fachada
+3622 N | Foto sem poste em destaque
+3623 R 2.5 0 7.5 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3624 N | Foto de rua sem poste em destaque
+3625 R 0.3 0 5.3 6 | Poste encostado na fachada
+3626 R 0.9 0 5.9 6 | Poste encostado na fachada
+3627 R 1.1 0 6.1 6 | Poste encostado na fachada
+3628 R 2.1 0 7.1 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3629 N | Foto de rua sem poste em destaque
+3630 R 3.3 0 8.3 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3631 R 3.1 0 8.1 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3632 R 0.1 0 5.1 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3633 R 0.1 0 5.1 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3634 N | Foto de rua sem poste em destaque
+3635 R 2.3 0 7.3 6 | Poste encostado na fachada
+3636 R 2.7 0 7.7 6 | Poste encostado na fachada
+3637 2.1 0 7.1 6
+3638 R 2.1 0 7.1 6 | Poste encostado na fachada
+3639 2.3 0 7.3 6
+3640 R 0 0 5 6 | Poste no canto da foto; Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3641 R 3.3 0 8.3 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3642 R 2.1 0 7.1 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3643 R 1.5 0 6.5 6 | Foto original pequena; zoom com pouca nitidez
+3644 R 2.5 0 7.5 6 | Poste encostado na fachada
+3645 2.5 0 7.5 6
+3646 R 2.3 0 7.3 6 | Poste encostado na fachada
+3647 R 3.1 0 8.1 6 | Foto original pequena; zoom com pouca nitidez
+3648 R 2.9 0 7.9 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3649 R 1.1 0 6.1 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3650 R 0.9 0 5.9 6 | Poste encostado na fachada
+3651 R 0.9 0 5.9 6 | Poste encostado na fachada
+3652 3.3 0 8.3 6
+3653 R 1.1 0 6.1 6 | Vegetação encobre o poste
+3654 R 3.1 0 8.1 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3655 R 2.1 0 7.1 6 | Poste encostado na fachada
+3656 R 1.3 0 6.3 6 | Poste encostado na fachada
+3657 1.5 0 6.5 6
+3658 1.9 0 6.9 6
+3659 1.9 0 6.9 6
+3660 R 1.9 0 6.9 6 | Poste encostado na fachada
+3661 1.3 0 6.3 6
+3662 0 0 5 6
+3663 R 1.1 0 6.1 6 | Poste encostado na fachada
+3664 R 2.9 0 7.9 6 | Foto original pequena; zoom com pouca nitidez
+3665 1.5 0 6.5 6
+3666 1.3 0 6.3 6
+3667 R 0 0 5 6 | Poste encostado na fachada
+3668 R 3.3 0 8.3 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3669 R 1.3 0 6.3 6 | Poste encostado na fachada
+3670 1.3 0 6.3 6
+3671 R 5 0 10 6 | Poste no canto da foto
+3672 R 1.7 0 6.7 6 | Foto original pequena; zoom com pouca nitidez
+3673 R 1.9 0 6.9 6 | Foto original pequena; zoom com pouca nitidez
+3674 R 2.9 0 7.9 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3675 R 1.5 0 6.5 6 | Poste encostado na fachada
+3676 R 1.3 0 6.3 6 | Poste encostado na fachada
+3677 R 1.3 0 6.3 6 | Vegetação encobre o poste
+3678 1.3 0 6.3 6
+3679 R 3.3 0 8.3 6 | Poste com pouca fiação
+3680 N | Foto de rua sem poste em destaque
+3681 R 2.9 0 7.9 6 | Foto original pequena; zoom com pouca nitidez; Foto com pouca nitidez
+3682 R 1.5 0 6.5 6 | Foto original pequena; zoom com pouca nitidez
+3683 R 0.5 0 5.5 6 | Poste encostado na fachada
+3684 R 2.3 0 7.3 6 | Vegetação encobre o poste
+3685 R 1.5 0 6.5 6 | Poste encostado na fachada; Foto original pequena; zoom com pouca nitidez
+3686 R 1.1 0 6.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+3687 2.5 0 7.5 6
+3688 1.3 0 6.3 6
+3689 R 1.9 0 6.9 6 | Foto original pequena; zoom com pouca nitidez
+3690 R 1.9 0 6.9 6 | Poste encostado na fachada
+3691 1.1 0 6.1 6
+3692 R 0 0 5 6 | Poste no canto da foto
+3693 1.7 0 6.7 6
+3694 N | Foto de rua sem poste em destaque
+3695 R 1.1 0 6.1 6 | Foto original pequena; zoom com pouca nitidez
+3696 R 5 0 10 6 | Poste no canto da foto
+3697 1.3 0 6.3 6
+3698 R 0.9 0 5.9 6 | Poste encostado na fachada
+3699 R 1.5 0 6.5 6 | Poste encostado na fachada
+3700 R 0.9 0 5.9 6 | Vegetação encobre o poste
+3701 1.7 0 6.7 6
+3702 2.1 0 7.1 6
+3703 1.3 0 6.3 6
+3704 R 2.1 0 7.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+3705 1.3 0 6.3 6
+3706 1.7 0 6.7 6
+3707 N | Imagem composta sem poste em destaque
+3708 R 1.3 0 6.3 6 | Poste encostado na fachada
+3709 2.1 0 7.1 6
+3710 3.7 0 8.7 6
+3711 1.5 0 6.5 6
+3712 1.3 0 6.3 6
+3713 1.3 0 6.3 6
+3714 R 2.1 0 7.1 6 | Poste encostado na fachada
+3715 R 1.7 0 6.7 6 | Poste encostado na fachada
+3716 R 1.7 0 6.7 6 | Poste encostado na fachada
+3717 R 0.9 0 5.9 6 | Poste encostado na fachada
+3718 R 1.9 0 6.9 6 | Poste encostado na fachada
+3719 1.5 0 6.5 6
+3720 R 1.9 0 6.9 6 | Poste inclinado; Poste encostado na fachada
+3721 R 5 0 10 6 | Poste no canto da foto
+3722 N | Foto sem poste visível (fachada)
+3723 R 1.3 0 6.3 6 | Vegetação encobre o poste
+3724 R 1.5 0 6.5 6 | Poste encostado na fachada
+3725 1.3 0 6.3 6
+3726 R 0.5 0 5.5 6 | Poste encostado na fachada
+3727 1.9 0 6.9 6
+3728 R 1.5 0 6.5 6 | Poste encostado na fachada
+3729 R 2.1 0 7.1 6 | Poste encostado na fachada
+3730 R 1.5 0 6.5 6 | Poste encostado na fachada
+3731 R 1.3 0 6.3 6 | Poste encostado na fachada
+3732 1.3 0 6.3 6
+3733 N | Foto sem poste visível (fachada)
+3734 2.1 0 7.1 6
+3735 R 2.1 0 7.1 6 | Poste encostado na fachada
+3736 R 1.3 0 6.3 6 | Poste encostado na fachada
+3737 R 0.9 0 5.9 6 | Poste encostado na fachada
+3738 1.3 0 6.3 6
+3739 1.7 0 6.7 6
+3740 R 1.5 0 6.5 6 | Poste encostado na fachada
+3741 R 1.1 0 6.1 6 | Poste encostado na fachada
+3742 R 0.5 0 5.5 6 | Poste encostado na fachada
+3743 N | Foto sem poste em destaque
+3744 1.5 0 6.5 6
+3745 R 1.1 0 6.1 6 | Poste encostado na fachada
+3746 R 1.3 0 6.3 6 | Poste encostado na fachada
+3747 R 0.9 0 5.9 6 | Poste encostado na fachada
+3748 1.5 0 6.5 6
+3749 R 1.7 0 6.7 6 | Poste encostado na fachada
+3750 1.3 0 6.3 6
+3751 R 2.1 0 7.1 6 | Poste encostado na fachada
+3752 2.1 0 7.1 6
+3753 1.3 0 6.3 6
+3754 R 1.3 0 6.3 6 | Há um segundo poste ao lado; zoom feito no poste central
+3755 R 1.1 0 6.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+3756 1.7 0 6.7 6
+3757 3.1 0 8.1 6
+3758 1.3 0 6.3 6
+3759 N | Poste encoberto por árvore
+3760 R 2.1 0 7.1 6 | Poste encostado na fachada
+3761 1.3 0 6.3 6
+3762 R 0.3 0 5.3 6 | Poste encostado na fachada
+3763 1.3 0 6.3 6
+3764 1.9 0 6.9 6
+3765 1.3 0 6.3 6
+3766 R 1.1 0 6.1 6 | Poste encostado na fachada
+3767 1.3 0 6.3 6
+3768 R 1.1 0 6.1 6 | Vegetação encobre o poste
+3769 R 1.5 0 6.5 6 | Vegetação encobre o poste
+3770 R 0.9 0 5.9 6 | Poste com pouca fiação
+3771 1.7 0 6.7 6
+3772 1.3 0 6.3 6
+3773 1.1 0 6.1 6
+3774 1.5 0 6.5 6
+3775 R 1.9 0 6.9 6 | Poste encostado na fachada
+3776 1.7 0 6.7 6
+3777 R 1.5 0 6.5 6 | Vegetação encobre o poste
+3778 R 1.3 0 6.3 6 | Vegetação encobre o poste
+3779 R 1.7 0 6.7 6 | Poste com pouca fiação
+3780 0.9 0 5.9 6
+3781 2.3 0 7.3 6
+3782 1.3 0 6.3 6
+3783 2.3 0 7.3 6
+3784 1.9 0 6.9 6
+3785 1.5 0 6.5 6
+3786 1.9 0 6.9 6
+3787 R 1.3 0 6.3 6 | Vegetação encobre o poste
+3788 1.3 0 6.3 6
+3789 1.5 0 6.5 6
+3790 1.5 0 6.5 6
+3791 1.5 0 6.5 6
+3792 1.5 0 6.5 6
+3793 1.3 0 6.3 6
+3794 1.7 0 6.7 6
+3795 R 5 0 10 6 | Poste no canto da foto
+3796 R 1.7 0 6.7 6 | Poste encostado na fachada
+3797 R 1.1 0 6.1 6 | Vegetação encobre o poste
+3798 R 0.9 0 5.9 6 | Vegetação encobre o poste
+3799 1.5 0 6.5 6
+3800 1.5 0 6.5 6
+3801 1.5 0 6.5 6
+3802 R 1.1 0 6.1 6 | Vegetação encobre o poste
+3803 1.3 0 6.3 6
+3804 1.7 0 6.7 6
+3805 1.5 0 6.5 6
+3806 1.5 0 6.5 6
+3807 1.3 0 6.3 6
+3808 R 1.5 0 6.5 6 | Vegetação encobre o poste
+3809 1.5 0 6.5 6
+3810 R 1.9 0 6.9 6 | Poste com pouca fiação
+3811 1.7 0 6.7 6
+3812 R 0.9 0 5.9 6 | Poste com pouca fiação
+3813 R 1.9 0 6.9 6 | Poste encostado na fachada
+3814 R 1.3 0 6.3 6 | Poste encostado na fachada
+3815 0.9 0 5.9 6
+3816 1.5 0 6.5 6
+3817 R 0.9 0 5.9 6 | Vegetação encobre o poste
+3818 R 1.7 0 6.7 6 | Foto com pouca nitidez
+3819 1.1 0 6.1 6
+3820 R 1.3 0 6.3 6 | Vegetação encobre o poste
+3821 1.7 0 6.7 6
+3822 1.3 0 6.3 6
+3823 1.5 0 6.5 6
+3824 1.5 0 6.5 6
+3825 R 1.1 0 6.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+3826 R 2.1 0 7.1 6 | Vegetação encobre o poste
+3827 R 0.9 0 5.9 6 | Vegetação encobre o poste; Poste encostado na fachada
+3828 R 1.3 0 6.3 6 | Há um segundo poste ao lado; zoom feito no poste central
+3829 1.7 0 6.7 6
+3830 1.9 0 6.9 6
+3831 1.5 0 6.5 6
+3832 R 1.1 0 6.1 6 | Foto com pouca nitidez
+3833 1.1 0 6.1 6
+3834 R 1.7 0 6.7 6 | Poste com pouca fiação
+3835 2.1 0 7.1 6
+3836 R 1.9 0 6.9 6 | Poste encostado na fachada
+3837 3.9 0 8.9 6
+3838 R 1.3 0 6.3 6 | Poste com pouca fiação
+3839 2.1 0 7.1 6
+3840 R 1.3 0 6.3 6 | Há um segundo poste ao lado; zoom feito no poste central
+3841 R 1.5 0 6.5 6 | Há um segundo poste ao lado; zoom feito no poste central
+3842 R 0 0 5 6 | Poste no canto da foto
+3843 R 5 0 10 6 | Poste no canto da foto; Poste encostado na fachada
+3844 1.9 0 6.9 6
+3845 2.3 0 7.3 6
+3846 1.3 0 6.3 6
+3847 R 0.9 0 5.9 6 | Poste com pouca fiação
+3848 R 1.5 0 6.5 6 | Poste com pouca fiação
+3849 1.1 0 6.1 6
+3850 0.5 0 5.5 6
+3851 R 1.1 0 6.1 6 | Poste encostado na fachada
+3852 1.1 0 6.1 6
+3853 R 1.9 0 6.9 6 | Foto com pouca nitidez
+3854 R 1.7 0 6.7 6 | Poste com pouca fiação
+3855 1.7 0 6.7 6
+3856 1.3 0 6.3 6
+3857 0.3 0 5.3 6
+3858 1.3 0 6.3 6
+3859 R 1.3 0 6.3 6 | Vegetação encobre o poste
+3860 1.5 0 6.5 6
+3861 1.7 0 6.7 6
+3862 0.5 0 5.5 6
+3863 1.5 0 6.5 6
+3864 R 0.9 0 5.9 6 | Vegetação encobre o poste
+3865 1.9 0 6.9 6
+3866 R 1.3 0 6.3 6 | Há um segundo poste ao lado; zoom feito no poste central
+3867 1.3 0 6.3 6
+3868 R 5 0 10 6 | Poste no canto da foto
+3869 R 3.5 0 8.5 6 | Poste encostado na fachada
+3870 N | Poste encoberto por árvore
+3871 1.9 0 6.9 6
+3872 1.3 0 6.3 6
+3873 B | Foto muito borrada
+3874 1.3 0 6.3 6
+3875 1.5 0 6.5 6
+3876 1.7 0 6.7 6
+3877 1.7 0 6.7 6
+3878 R 0.9 0 5.9 6 | Vegetação encobre o poste
+3879 B | Foto muito borrada
+3880 1.7 0 6.7 6
+3881 R 0 0 5 6 | Poste no canto da foto; Poste encostado na fachada
+3882 R 0.3 0 5.3 6 | Há um segundo poste ao lado; zoom feito no poste central
+3883 1.3 0 6.3 6
+3884 1.1 0 6.1 6
+3885 1.1 0 6.1 6
+3886 1.7 0 6.7 6
+3887 R 1.3 0 6.3 6 | Vegetação encobre o poste
+3888 1.3 0 6.3 6
+3889 1.1 0 6.1 6
+3890 1.7 0 6.7 6
+3891 1.5 0 6.5 6
+3892 R 1.1 0 6.1 6 | Vegetação encobre o poste
+3893 1.3 0 6.3 6
+3894 R 1.1 0 6.1 6 | Poste encostado na fachada
+3895 1.7 0 6.7 6
+3896 1.5 0 6.5 6
+3897 1.7 0 6.7 6
+3898 1.3 0 6.3 6
+3899 0.9 0 5.9 6
+3900 1.9 0 6.9 6
+3901 1.3 0 6.3 6
+3902 0.3 0 5.3 6
+3903 1.3 0 6.3 6
+3904 R 1.3 0 6.3 6 | Há um segundo poste ao lado; zoom feito no poste central
+3905 2.7 0 7.7 6
+3906 1.7 0 6.7 6
+3907 B | Foto muito borrada
+3908 R 1.3 0 6.3 6 | Poste encostado na fachada
+3909 3.9 0 8.9 6
+3910 N | Foto sem poste visível
+3911 R 0.9 0 5.9 6 | Vegetação encobre o poste
+3912 1.9 0 6.9 6
+3913 1.3 0 6.3 6
+3914 1.3 0 6.3 6
+3915 R 1.5 0 6.5 6 | Há um segundo poste ao lado; zoom feito no poste central
+3916 1.7 0 6.7 6
+3917 2.3 0 7.3 6
+3918 1.3 0 6.3 6
+3919 R 0.9 0 5.9 6 | Vegetação encobre o poste
+3920 R 1.3 0 6.3 6 | Poste encostado na fachada
+3921 R 0.9 0 5.9 6 | Poste encostado na fachada
+3922 R 1.9 0 6.9 6 | Poste encostado na fachada
+3923 1.3 0 6.3 6
+3924 1.9 0 6.9 6
+3925 R 1.3 0 6.3 6 | Vegetação encobre o poste
+3926 R 1.1 0 6.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+3927 R 3.1 0 8.1 6 | Poste encostado na fachada
+3928 R 0.7 0 5.7 6 | Vegetação encobre o poste
+3929 R 1.9 0 6.9 6 | Vegetação encobre o poste
+3930 N | Imagem inválida (erro de carregamento do mapa)
+3931 1.3 0 6.3 6
+3932 1.3 0 6.3 6
+3933 1.7 0 6.7 6
+3934 1.3 0 6.3 6
+3935 R 5 0 10 6 | Poste no canto da foto; Poste encostado na fachada
+3936 1.3 0 6.3 6
+3937 2.1 0 7.1 6
+3938 3.7 0 8.7 6
+3939 1.3 0 6.3 6
+3940 R 1.3 0 6.3 6 | Há um segundo poste ao lado; zoom feito no poste central
+3941 1.7 0 6.7 6
+3942 1.7 0 6.7 6
+3943 0.7 0 5.7 6
+3944 0.9 0 5.9 6
+3945 1.1 0 6.1 6
+3946 R 1.7 0 6.7 6 | Poste com pouca fiação
+3947 1.7 0 6.7 6
+3948 1.1 0 6.1 6
+3949 R 1.3 0 6.3 6 | Vegetação encobre o poste
+3950 1.1 0 6.1 6
+3951 R 1.1 0 6.1 6 | Vegetação encobre o poste
+3952 1.1 0 6.1 6
+3953 1.3 0 6.3 6
+3954 0.9 0 5.9 6
+3955 2.1 0 7.1 6
+3956 R 2.3 0 7.3 6 | Vegetação encobre o poste
+3957 1.1 0 6.1 6
+3958 R 3.1 0 8.1 6 | Poste encostado na fachada
+3959 B | Foto muito borrada
+3960 1.7 0 6.7 6
+3961 R 0.9 0 5.9 6 | Há um segundo poste ao lado; zoom feito no poste central
+3962 3.1 0 8.1 6
+3963 0.5 0 5.5 6
+3964 0.7 0 5.7 6
+3965 R 2.7 0 7.7 6 | Poste encostado na fachada
+3966 0.9 0 5.9 6
+3967 0.9 0 5.9 6
+3968 1.3 0 6.3 6
+3969 0.9 0 5.9 6
+3970 R 2.9 0 7.9 6 | Poste encostado na fachada
+3971 N | Foto sem poste em destaque
+3972 1.9 0 6.9 6
+3973 1.9 0 6.9 6
+3974 1.1 0 6.1 6
+3975 0.9 0 5.9 6
+3976 R 1.3 0 6.3 6 | Vegetação encobre o poste
+3977 R 1.3 0 6.3 6 | Vegetação encobre o poste
+3978 1.3 0 6.3 6
+3979 1.9 0 6.9 6
+3980 R 1.9 0 6.9 6 | Foto original pequena; zoom com pouca nitidez
+3981 1.3 0 6.3 6
+3982 1.1 0 6.1 6
+3983 1.5 0 6.5 6
+3984 1.3 0 6.3 6
+3985 R 1.9 0 6.9 6 | Vegetação encobre o poste
+3986 1.9 0 6.9 6
+3987 R 0.9 0 5.9 6 | Vegetação encobre o poste
+3988 R 1.3 0 6.3 6 | Vegetação encobre o poste
+3989 1.3 0 6.3 6
+3990 2.1 0 7.1 6
+3991 1.7 0 6.7 6
+3992 1.3 0 6.3 6
+3993 R 0.9 0 5.9 6 | Vegetação encobre o poste
+3994 1.3 0 6.3 6
+3995 1.5 0 6.5 6
+3996 B | Foto muito borrada
+3997 1.5 0 6.5 6
+3998 1.1 0 6.1 6
+3999 1.1 0 6.1 6
+4000 R 1.7 0 6.7 6 | Há um segundo poste ao lado; zoom feito no poste central
+4001 R 0.9 0 5.9 6 | Poste encostado na fachada
+4002 R 1.5 0 6.5 6 | Poste com pouca fiação
+4003 R 0 0 5 6 | Poste no canto da foto; Poste com pouca fiação
+4004 B | Foto muito borrada
+4005 1.7 0 6.7 6
+4006 0.9 0 5.9 6
+4007 R 2.1 0 7.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+4008 R 2.7 0 7.7 6 | Há um segundo poste ao lado; zoom feito no poste central
+4009 0.5 0 5.5 6
+4010 R 1.3 1 6.3 7 | Poste com pouca fiação
+4011 1.3 0 6.3 6
+4012 R 1.3 1 6.3 7 | Poste com pouca fiação
+4013 R 1.5 1 6.5 7 | Poste com pouca fiação
+4014 R 1.5 1 6.5 7 | Poste com pouca fiação
+4015 4.3 1 9.3 7
+4016 R 1.3 0 6.3 6 | Vegetação encobre o poste
+4017 R 1.3 0 6.3 6 | Vegetação encobre o poste
+4018 1.3 0 6.3 6
+4019 R 5 0 10 6 | Poste no canto da foto
+4020 R 1.7 0 6.7 6 | Poste encostado na fachada
+4021 R 1.5 1 6.5 7 | Poste com pouca fiação
+4022 R 0.9 0 5.9 6 | Poste encostado na fachada
+4023 1.3 0 6.3 6
+4024 N | Foto sem poste visível (fachada)
+4025 1.5 0 6.5 6
+4026 1.5 0 6.5 6
+4027 R 1.1 0 6.1 6 | Poste encostado na fachada
+4028 1.1 0 6.1 6
+4029 R 2.1 0 7.1 6 | Poste encostado na fachada
+4030 R 1.5 0 6.5 6 | Poste encostado na fachada
+4031 1.5 0 6.5 6
+4032 1.3 0 6.3 6
+4033 1.9 0 6.9 6
+4034 1.3 0 6.3 6
+4035 1.7 0 6.7 6
+4036 R 1.9 0 6.9 6 | Vegetação encobre o poste
+4037 2.9 0 7.9 6
+4038 R 1.3 0 6.3 6 | Há um segundo poste ao lado; zoom feito no poste central
+4039 1.9 0 6.9 6
+4040 R 1.3 0 6.3 6 | Vegetação encobre o poste
+4041 1.7 0 6.7 6
+4042 N | Foto sem poste visível
+4043 1.3 0 6.3 6
+4044 1.9 0 6.9 6
+4045 1.9 0 6.9 6
+4046 1.7 0 6.7 6
+4047 0.9 0 5.9 6
+4048 1.1 0 6.1 6
+4049 0.3 0 5.3 6
+4050 R 2.7 0 7.7 6 | Poste inclinado
+4051 1.7 0 6.7 6
+4052 0.9 0 5.9 6
+4053 1.5 0 6.5 6
+4054 R 2.1 0 7.1 6 | Vegetação encobre o poste
+4055 2.3 0 7.3 6
+4056 1.7 0 6.7 6
+4057 1.1 0 6.1 6
+4058 1.3 0 6.3 6
+4059 R 2.5 1 7.5 7 | Poste com pouca fiação
+4060 R 0.5 0 5.5 6 | Poste com pouca fiação
+4061 1.3 0 6.3 6
+4062 R 1.3 0 6.3 6 | Poste com pouca fiação
+4063 1.3 0 6.3 6
+4064 R 0.9 0 5.9 6 | Poste encostado na fachada
+4065 1.7 0 6.7 6
+4066 1.1 0 6.1 6
+4067 0.5 0 5.5 6
+4068 N | Foto sem poste visível
+4069 R 1.1 0 6.1 6 | Poste encostado na fachada
+4070 1.7 0 6.7 6
+4071 R 1.7 1 6.7 7 | Poste com pouca fiação
+4072 R 1.1 0 6.1 6 | Poste com pouca fiação
+4073 R 1.3 1 6.3 7 | Poste com pouca fiação
+4074 2.7 0 7.7 6
+4075 1.3 0 6.3 6
+4076 1.3 0 6.3 6
+4077 R 0.9 0 5.9 6 | Vegetação encobre o poste
+4078 1.3 0 6.3 6
+4079 N | Foto sem poste visível
+4080 1.7 1 6.7 7
+4081 1.7 0 6.7 6
+4082 1.3 0 6.3 6
+4083 1.3 0 6.3 6
+4084 1.5 1 6.5 7
+4085 1.9 0 6.9 6
+4086 R 1.7 0 6.7 6 | Poste encostado na fachada
+4087 1.3 0 6.3 6
+4088 1.5 0 6.5 6
+4089 0.9 0 5.9 6
+4090 1.5 0 6.5 6
+4091 1.7 0 6.7 6
+4092 1.3 0 6.3 6
+4093 R 0 0 5 6 | Há um segundo poste ao lado; zoom feito no poste central
+4094 1.5 0 6.5 6
+4095 1.7 0 6.7 6
+4096 2.1 0 7.1 6
+4097 1.3 0 6.3 6
+4098 1.3 1 6.3 7
+4099 1.5 0 6.5 6
+4100 0.9 0 5.9 6
+4101 1.3 0 6.3 6
+4102 N | Foto sem poste visível (fachada)
+4103 1.1 0 6.1 6
+4104 R 1.1 0 8.1 6 | Dois postes lado a lado, zoom pega os dois; Poste inclinado
+4105 1.9 0 6.9 6
+4106 1.7 0 6.7 6
+4107 R 0.5 0 5.5 6 | Vegetação encobre o poste
+4108 1.3 0 6.3 6
+4109 R 1.5 0 6.5 6 | Vegetação encobre o poste
+4110 1.9 0 6.9 6
+4111 R 1.9 0 6.9 6 | Vegetação encobre o poste
+4112 N | Imagem preta (sem conteúdo)
+4113 1.3 0 6.3 6
+4114 R 1.7 1 6.7 7 | Poste com pouca fiação
+4115 R 1.9 2 6.9 8 | Poste com pouca fiação
+4116 5 0 10 6
+4117 R 1.3 1 8.3 7 | Dois postes lado a lado, zoom pega os dois
+4118 1.1 0 6.1 6
+4119 2.7 0 7.7 6
+4120 R 2.1 2 7.1 8 | Foto com pouca nitidez; Poste com pouca fiação
+4121 N | Foto sem poste visível
+4122 1.3 0 6.3 6
+4123 B | Foto muito borrada
+4124 1.9 0 6.9 6
+4125 B | Foto muito borrada
+4126 R 1.7 1 6.7 7 | Poste com pouca fiação
+4127 1.3 0 6.3 6
+4128 1.3 0 6.3 6
+4129 1.5 0 6.5 6
+4130 1.5 0 6.5 6
+4131 R 1.3 0 6.3 6 | Vegetação encobre o poste
+4132 R 1.3 0 6.3 6 | Vegetação encobre o poste
+4133 1.3 0 6.3 6
+4134 R 1.5 0 6.5 6 | Poste encostado na fachada
+4135 1.7 0 6.7 6
+4136 1.3 0 6.3 6
+4137 R 1.3 0 6.3 6 | Poste com pouca fiação
+4138 R 1.3 0 6.3 6 | Poste com pouca fiação
+4139 R 1.1 0 8.1 6 | Dois postes lado a lado, zoom pega os dois; Poste inclinado
+4140 R 2.7 0 7.7 6 | Há um segundo poste ao lado; zoom feito no poste central
+4141 1.3 0 6.3 6
+4142 B | Foto muito borrada
+4143 R 2.1 0 7.1 6 | Vegetação encobre o poste
+4144 R 0.9 0 5.9 6 | Poste encostado na fachada
+4145 1.5 0 6.5 6
+4146 B | Foto muito borrada
+4147 R 1.1 0 6.1 6 | Vegetação encobre o poste
+4148 1.1 0 6.1 6
+4149 R 2.5 1 7.5 7 | Poste com pouca fiação
+4150 1.3 1 6.3 7
+4151 R 1.3 1 6.3 7 | Poste com pouca fiação
+4152 R 1.3 0 6.3 6 | Há um segundo poste ao lado; zoom feito no poste central
+4153 B | Foto muito borrada
+4154 R 2.1 1 7.1 7 | Há um segundo poste ao lado; zoom feito no poste central
+4155 R 1.1 2 6.1 8 | Poste com pouca fiação
+4156 R 1.1 0 6.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+4157 R 1.3 1 6.3 7 | Poste com pouca fiação
+4158 R 1.3 1 6.3 7 | Poste com pouca fiação
+4159 B | Foto muito borrada
+4160 R 1.3 0 8.3 6 | Dois postes lado a lado, zoom pega os dois
+4161 1.5 0 6.5 6
+4162 0.3 0 5.3 6
+4163 1.7 0 6.7 6
+4164 R 1.9 0 6.9 6 | A foto original já é um close da fiação; base do poste não aparece
+4165 1.9 0 6.9 6
+4166 1.3 1 6.3 7
+4167 B | Foto muito borrada
+4168 R 1.3 1 6.3 7 | Poste com pouca fiação
+4169 2.3 0 7.3 6
+4170 R 1.3 1 6.3 7 | Poste com pouca fiação
+4171 R 3.7 0 8.7 6 | Foto com pouca nitidez; Poste com pouca fiação
+4172 R 3.1 2 8.1 8 | Poste com pouca fiação
+4173 R 1.3 0 6.3 6 | Foto com pouca nitidez
+4174 R 1.7 2 6.7 8 | Poste com pouca fiação
+4175 R 2.3 2 7.3 8 | Vegetação encobre o poste; Poste com pouca fiação
+4176 R 1.9 0 6.9 6 | Poste com pouca fiação
+4177 R 1.1 0 6.1 6 | Vegetação encobre o poste
+4178 R 1.3 1 6.3 7 | Vegetação encobre o poste; Poste com pouca fiação
+4179 R 1.7 1 6.7 7 | Poste com pouca fiação
+4180 2.1 0 7.1 6
+4181 1.7 0 6.7 6
+4182 1.1 0 6.1 6
+4183 R 1.3 2 6.3 8 | Poste com pouca fiação
+4184 1.1 0 6.1 6
+4185 2.1 0 7.1 6
+4186 R 3.1 0 8.1 6 | Poste com pouca fiação
+4187 2.1 0 7.1 6
+4188 B | Foto muito borrada
+4189 B | Foto muito borrada
+4190 R 1.3 0 6.3 6 | Poste encostado na fachada
+4191 3.1 0 8.1 6
+4192 2.1 0 7.1 6
+4193 1.3 0 6.3 6
+4194 R 1.5 0 6.5 6 | Poste encostado na fachada
+4195 R 1.7 1 6.7 7 | Há um segundo poste ao lado; zoom feito no poste central
+4196 R 1.9 2 6.9 8 | Poste com pouca fiação
+4197 R 1.7 0 6.7 6 | Poste com pouca fiação
+4198 1.3 1 6.3 7
+4199 R 2.3 0 7.3 6 | Há um segundo poste ao lado; zoom feito no poste central
