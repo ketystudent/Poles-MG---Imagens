@@ -1,0 +1,600 @@
+0 R 1.5 2 6.5 8 | Poste com pouca fiação
+1 1.1 2 6.1 8
+2 0.7 2 5.7 8
+3 0.9 1 5.9 7
+4 R 1.7 2 6.7 8 | Poste com pouca fiação
+5 R 1.3 2 6.3 8 | Há um segundo poste ao lado; zoom feito no poste central
+6 R 1.7 0 6.7 6 | Poste com pouca fiação
+7 0.5 0 5.5 6
+8 R 1.5 1 6.5 7 | Poste com pouca fiação
+9 R 1.3 2 6.3 8 | Foto com pouca nitidez; Poste com pouca fiação
+10 R 0.9 2 5.9 8 | Foto com pouca nitidez
+11 R 3.9 2 8.9 8 | Foto com pouca nitidez; Há um segundo poste ao lado; zoom feito no poste central
+12 R 1.1 1 6.1 7 | Poste com pouca fiação
+13 R 0.9 0 5.9 6 | Vegetação encobre o poste; Poste com pouca fiação
+14 R 1.3 2 6.3 8 | Poste com pouca fiação
+15 R 1.1 2 6.1 8 | Poste com pouca fiação
+16 R 1.3 2 6.3 8 | Poste com pouca fiação
+17 R 1.3 0 6.3 6 | Poste com pouca fiação
+18 R 1.3 2 6.3 8 | Poste com pouca fiação
+19 R 3.7 2 8.7 8 | Poste com pouca fiação
+20 R 2.5 3 7.5 9 | Poste inclinado
+21 R 1.5 0 6.5 6 | Poste com pouca fiação
+22 R 2.5 0 7.5 6 | Vegetação encobre o poste; Poste com pouca fiação
+23 R 0.9 0 5.9 6 | Poste com pouca fiação
+24 R 2.9 3 7.9 9 | Poste com pouca fiação
+25 1.5 1 6.5 7
+26 R 1.5 2 6.5 8 | Vegetação encobre o poste; Poste com pouca fiação
+27 R 1.5 1 8.5 7 | Dois postes lado a lado, zoom pega os dois
+28 1.9 0 6.9 6
+29 R 1.3 1 6.3 7 | Poste com pouca fiação
+30 R 1.5 2 6.5 8 | Poste com pouca fiação
+31 1.5 0 6.5 6
+32 R 3.9 2 8.9 8 | Poste com pouca fiação
+33 R 0.9 1 5.9 7 | Poste com pouca fiação
+34 R 1.1 2 6.1 8 | Poste com pouca fiação
+35 R 1.1 0 6.1 6 | Poste com pouca fiação
+36 R 2.7 1 7.7 7 | Poste com pouca fiação
+37 R 1.9 2 6.9 8 | Poste com pouca fiação
+38 R 0.9 1 5.9 7 | Poste com pouca fiação
+39 R 2.1 1 7.1 7 | Poste com pouca fiação
+40 R 1.1 1 6.1 7 | Poste com pouca fiação
+41 R 1.3 1 6.3 7 | Poste com pouca fiação
+42 R 0.9 2 5.9 8 | Poste com pouca fiação
+43 3.1 1 8.1 7
+44 R 1.7 0 6.7 6 | Poste com pouca fiação
+45 R 0.9 0 5.9 6 | Poste encostado na fachada; Poste com pouca fiação
+46 1.9 0 6.9 6
+47 R 2.1 2 7.1 8 | Poste com pouca fiação
+48 N | Foto sem poste visível
+49 R 3.1 0 8.1 6 | Poste com pouca fiação
+50 R 1.9 2 6.9 8 | Poste com pouca fiação
+51 R 1.7 0 6.7 6 | Poste com pouca fiação
+52 1.3 1 6.3 7
+53 2.3 1 7.3 7
+54 R 0.5 0 5.5 6 | Poste encostado na fachada
+55 R 1.3 2 6.3 8 | Poste com pouca fiação
+56 1.5 0 6.5 6
+57 R 0.9 1 5.9 7 | Poste com pouca fiação
+58 R 1.1 2 6.1 8 | Poste com pouca fiação
+59 R 5 0 10 6 | Poste no canto da foto; Poste com pouca fiação
+60 1.7 0 6.7 6
+61 R 1.1 1 6.1 7 | Vegetação encobre o poste
+62 R 0.7 1 5.7 7 | Poste com pouca fiação
+63 R 1.1 0 6.1 6 | Poste com pouca fiação
+64 R 1.3 1 6.3 7 | Poste com pouca fiação
+65 R 1.1 1 6.1 7 | Poste com pouca fiação
+66 R 1.1 1 6.1 7 | Poste com pouca fiação
+67 R 1.1 0 6.1 6 | Poste com pouca fiação
+68 R 1.5 0 6.5 6 | Poste com pouca fiação
+69 R 0.5 3 5.5 9 | Foto com pouca nitidez; Poste com pouca fiação
+70 R 1.1 2 6.1 8 | Foto com pouca nitidez; Poste com pouca fiação
+71 R 1.9 1 6.9 7 | Foto com pouca nitidez; Poste com pouca fiação
+72 R 1.3 1 6.3 7 | Poste com pouca fiação
+73 R 1.1 0 6.1 6 | Poste com pouca fiação
+74 R 1.3 0 6.3 6 | Poste com pouca fiação
+75 1.3 0 6.3 6
+76 N | Foto sem poste visível
+77 R 2.5 1 7.5 7 | Há um segundo poste ao lado; zoom feito no poste central
+78 1.3 0 6.3 6
+79 R 1.1 1 6.1 7 | Poste com pouca fiação
+80 1.5 0 6.5 6
+81 N | Foto sem poste visível
+82 1.1 0 6.1 6
+83 R 1.9 0 6.9 6 | Poste com pouca fiação
+84 0.9 0 5.9 6
+85 R 0.5 0 5.5 6 | Poste com pouca fiação
+86 R 2.3 1 7.3 7 | Há um segundo poste ao lado; zoom feito no poste central
+87 R 1.3 1 6.3 7 | Poste com pouca fiação
+88 R 1.3 1 6.3 7 | Poste com pouca fiação
+89 R 1.3 1 6.3 7 | Poste com pouca fiação
+90 R 0.9 1 5.9 7 | Poste com pouca fiação
+91 R 1.1 0 6.1 6 | Poste com pouca fiação
+92 R 0.9 1 5.9 7 | Poste com pouca fiação
+93 1.5 0 6.5 6
+94 2.1 1 7.1 7
+95 R 0.5 1 5.5 7 | Poste com pouca fiação
+96 R 1.7 2 6.7 8 | Foto com pouca nitidez; Poste com pouca fiação
+97 R 1.3 2 6.3 8 | Poste com pouca fiação
+98 R 2.3 0 7.3 6 | Há um segundo poste ao lado; zoom feito no poste central
+99 R 2.1 0 7.1 6 | Poste com pouca fiação
+100 1.3 0 6.3 6
+101 0.9 0 5.9 6
+102 1.1 0 6.1 6
+103 N | Foto sem poste visível
+104 R 1.5 0 6.5 6 | Há um segundo poste ao lado; zoom feito no poste central
+105 1.3 1 6.3 7
+106 R 1.5 0 6.5 6 | Há um segundo poste ao lado; zoom feito no poste central
+107 R 0.3 0 5.3 6 | Vegetação encobre o poste
+108 R 1.3 0 6.3 6 | Poste com pouca fiação
+109 R 1.3 1 6.3 7 | Poste com pouca fiação
+110 R 1.1 2 6.1 8 | Poste com pouca fiação
+111 N | Foto sem poste visível
+112 R 1.1 1 6.1 7 | Poste com pouca fiação
+113 R 1.3 0 6.3 6 | Poste com pouca fiação
+114 R 1.3 0 6.3 6 | Poste com pouca fiação
+115 R 1.3 0 6.3 6 | Poste com pouca fiação
+116 R 1.7 0 6.7 6 | Poste com pouca fiação
+117 R 1.3 0 6.3 6 | Há um segundo poste ao lado; zoom feito no poste central
+118 R 1.1 1 6.1 7 | Poste com pouca fiação
+119 R 1.7 1 6.7 7 | Poste com pouca fiação
+120 R 1.7 1 6.7 7 | Poste com pouca fiação
+121 R 0.9 3 5.9 9 | Foto com pouca nitidez; Poste com pouca fiação
+122 R 1.7 0 6.7 6 | Poste com pouca fiação
+123 R 0.5 0 5.5 6 | Há um segundo poste ao lado; zoom feito no poste central
+124 R 1.3 0 6.3 6 | Poste com pouca fiação
+125 R 2.3 2 7.3 8 | Poste com pouca fiação
+126 R 3.9 0 8.9 6 | Há um segundo poste ao lado; zoom feito no poste central
+127 1.3 0 6.3 6
+128 R 1.3 2 6.3 8 | Poste com pouca fiação
+129 R 1.3 0 6.3 6 | Vegetação encobre o poste
+130 2.1 1 7.1 7
+131 R 0 1 5 7 | Há um segundo poste ao lado; zoom feito no poste central
+132 R 1.1 0 6.1 6 | Poste encostado na fachada
+133 1.3 0 6.3 6
+134 R 1.3 2 6.3 8 | Poste com pouca fiação
+135 R 1.1 0 6.1 6 | Poste com pouca fiação
+136 R 1.3 0 6.3 6 | Poste com pouca fiação
+137 R 3.7 1 8.7 7 | Há um segundo poste ao lado; zoom feito no poste central
+138 R 1.3 2 6.3 8 | Poste com pouca fiação
+139 R 5 0 10 6 | Poste no canto da foto; Poste com pouca fiação
+140 R 1.5 1 6.5 7 | Poste com pouca fiação
+141 1.3 0 6.3 6
+142 1.1 0 6.1 6
+143 N | Foto sem poste visível
+144 0.9 0 5.9 6
+145 1.3 0 6.3 6
+146 R 1.3 0 6.3 6 | Poste com pouca fiação
+147 R 1.1 0 6.1 6 | Poste com pouca fiação
+148 R 1.9 0 6.9 6 | Poste com pouca fiação
+149 R 1.1 0 6.1 6 | Poste com pouca fiação
+150 2.1 1 7.1 7
+151 R 1.3 0 6.3 6 | Poste com pouca fiação
+152 R 0.9 1 5.9 7 | Poste com pouca fiação
+153 0.9 0 5.9 6
+154 R 0.9 0 5.9 6 | Poste com pouca fiação
+155 N | Foto sem poste visível
+156 R 1.1 1 6.1 7 | Poste com pouca fiação
+157 R 1.7 1 6.7 7 | Poste com pouca fiação
+158 R 1.5 0 6.5 6 | Poste com pouca fiação
+159 R 1.3 1 6.3 7 | Poste com pouca fiação
+160 N | Foto sem poste visível
+161 0.9 0 5.9 6
+162 R 1.1 1 6.1 7 | Vegetação encobre o poste; Poste com pouca fiação
+163 N | Foto sem poste visível
+164 R 1.1 1 6.1 7 | Poste com pouca fiação
+165 R 0 0 5 6 | Poste com pouca fiação
+166 R 1.1 1 6.1 7 | Poste com pouca fiação
+167 N | Foto sem poste visível
+168 R 1.3 0 6.3 6 | Poste encostado na fachada
+169 R 1.1 1 6.1 7 | Poste com pouca fiação
+170 1.1 0 6.1 6
+171 R 0.1 0 5.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+172 R 1.3 0 6.3 6 | Poste com pouca fiação
+173 R 1.3 1 6.3 7 | Poste com pouca fiação
+174 N | Foto sem poste visível
+175 N | Foto sem poste visível
+176 R 1.5 0 6.5 6 | Poste com pouca fiação
+177 R 1.3 2 6.3 8 | Poste com pouca fiação
+178 R 1.5 2 6.5 8 | Poste com pouca fiação
+179 N | Foto sem poste visível
+180 R 1.1 0 6.1 6 | Foto com pouca nitidez; Poste com pouca fiação
+181 1.1 0 6.1 6
+182 1.3 0 6.3 6
+183 1.1 0 6.1 6
+184 R 1.1 0 6.1 6 | Vegetação encobre o poste
+185 R 1.5 2 6.5 8 | Poste com pouca fiação
+186 R 3.1 2 8.1 8 | Poste inclinado; Poste com pouca fiação
+187 R 0.9 2 5.9 8 | Poste com pouca fiação
+188 R 1.5 1 6.5 7 | Poste com pouca fiação
+189 R 1.1 2 6.1 8 | Foto com pouca nitidez
+190 R 3.5 1 8.5 7 | Poste com pouca fiação
+191 1.5 1 6.5 7
+192 R 1.5 1 6.5 7 | Vegetação encobre o poste
+193 R 1.3 0 6.3 6 | Poste com pouca fiação
+194 1.1 0 6.1 6
+195 R 1.9 0 6.9 6 | Poste com pouca fiação
+196 1.7 0 6.7 6
+197 R 1.9 0 6.9 6 | Poste com pouca fiação
+198 R 1.5 0 6.5 6 | Poste com pouca fiação
+199 R 1.1 0 6.1 6 | Vegetação encobre o poste
+200 0.9 0 5.9 6
+201 R 1.7 1 6.7 7 | Poste com pouca fiação
+202 1.1 1 6.1 7
+203 1.1 0 6.1 6
+204 0.9 0 5.9 6
+205 R 0.5 3 5.5 9 | Foto com pouca nitidez; Há um segundo poste ao lado; zoom feito no poste central
+206 R 1.7 3 6.7 9 | Foto com pouca nitidez; Poste com pouca fiação
+207 R 1.5 0 6.5 6 | Poste com pouca fiação
+208 1.7 0 6.7 6
+209 1.1 0 6.1 6
+210 R 0.9 0 5.9 6 | Há um segundo poste ao lado; zoom feito no poste central
+211 1.9 0 6.9 6
+212 1.5 0 6.5 6
+213 R 0.3 1 5.3 7 | Poste encostado na fachada
+214 1.1 1 6.1 7
+215 R 1.5 0 6.5 6 | Poste encostado na fachada
+216 R 1.1 1 6.1 7 | Poste com pouca fiação
+217 R 1.5 0 6.5 6 | Poste encostado na fachada
+218 1.3 0 6.3 6
+219 1.3 0 6.3 6
+220 R 1.1 0 6.1 6 | Poste com pouca fiação
+221 R 5 2 10 8 | Poste no canto da foto; Poste com pouca fiação
+222 1.5 0 6.5 6
+223 1.3 0 6.3 6
+224 1.3 0 6.3 6
+225 R 1.5 0 6.5 6 | Poste com pouca fiação
+226 R 1.9 0 6.9 6 | Há um segundo poste ao lado; zoom feito no poste central
+227 1.3 0 6.3 6
+228 1.1 0 6.1 6
+229 R 2.1 0 7.1 6 | Poste encostado na fachada
+230 R 1.3 1 6.3 7 | Poste com pouca fiação
+231 R 1.7 0 6.7 6 | Poste com pouca fiação
+232 R 0.9 0 5.9 6 | Poste com pouca fiação
+233 R 1.3 0 6.3 6 | Há um segundo poste ao lado; zoom feito no poste central
+234 N | Foto sem poste visível
+235 0.7 0 5.7 6
+236 N | Foto sem poste visível
+237 R 1.1 0 6.1 6 | Poste com pouca fiação
+238 R 0.9 0 5.9 6 | Poste encostado na fachada
+239 1.1 0 6.1 6
+240 1.1 0 6.1 6
+241 1.3 0 6.3 6
+242 R 5 1 10 7 | Poste no canto da foto
+243 1.1 0 6.1 6
+244 R 1.5 0 6.5 6 | Poste encostado na fachada
+245 R 0 0 5 6 | Poste no canto da foto
+246 1.5 0 6.5 6
+247 0.9 0 5.9 6
+248 R 1.1 2 6.1 8 | Poste com pouca fiação
+249 R 1.3 1 6.3 7 | Vegetação encobre o poste
+250 1.5 0 6.5 6
+251 R 1.1 2 6.1 8 | Há um segundo poste ao lado; zoom feito no poste central
+252 R 1.1 2 6.1 8 | Poste com pouca fiação
+253 R 1.3 1 6.3 7 | Poste com pouca fiação
+254 R 1.1 2 6.1 8 | Poste com pouca fiação
+255 R 1.5 2 6.5 8 | Poste com pouca fiação
+256 R 1.5 0 6.5 6 | A foto original já é um close da fiação; base do poste não aparece
+257 1.3 1 6.3 7
+258 R 1.3 2 6.3 8 | Poste com pouca fiação
+259 R 0.9 0 5.9 6 | Poste com pouca fiação
+260 R 1.1 0 6.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+261 R 1.3 0 6.3 6 | Poste com pouca fiação
+262 R 1.1 1 6.1 7 | Poste com pouca fiação
+263 R 0.9 0 5.9 6 | Poste com pouca fiação
+264 N | Foto sem poste visível
+265 R 0.9 3 7.9 9 | Dois postes lado a lado, zoom pega os dois; Poste com pouca fiação
+266 R 1.1 2 6.1 8 | Poste com pouca fiação
+267 2.1 0 7.1 6
+268 R 1.5 0 6.5 6 | Poste encostado na fachada
+269 1.3 0 6.3 6
+270 0.5 0 5.5 6
+271 R 0.9 0 5.9 6 | Há um segundo poste ao lado; zoom feito no poste central
+272 R 1.3 1 6.3 7 | Poste com pouca fiação
+273 1.5 1 6.5 7
+274 1.1 0 6.1 6
+275 B | Foto muito borrada
+276 R 1.5 1 6.5 7 | Poste com pouca fiação
+277 R 1.7 0 6.7 6 | Foto com pouca nitidez
+278 1.3 0 6.3 6
+279 1.5 0 6.5 6
+280 1.7 1 6.7 7
+281 N | Foto sem poste visível
+282 1.1 1 6.1 7
+283 R 2.9 0 7.9 6 | Poste encostado na fachada
+284 1.5 0 6.5 6
+285 1.3 2 6.3 8
+286 2.7 1 7.7 7
+287 R 1.9 0 6.9 6 | Foto com pouca nitidez
+288 2.9 0 7.9 6
+289 R 1.3 0 6.3 6 | Foto com pouca nitidez; Poste encostado na fachada
+290 1.1 0 6.1 6
+291 0 1 5 7
+292 1.9 0 6.9 6
+293 1.3 1 6.3 7
+294 R 0.9 2 5.9 8 | Poste com pouca fiação
+295 2.9 0 7.9 6
+296 1.5 0 6.5 6
+297 2.7 0 7.7 6
+298 3.1 0 8.1 6
+299 3.9 0 8.9 6
+300 1.1 0 6.1 6
+301 1.1 0 6.1 6
+302 R 0 0 5 6 | Poste no canto da foto
+303 1.1 0 6.1 6
+304 R 3.5 0 8.5 6 | Poste encostado na fachada
+305 1.3 1 6.3 7
+306 3.3 1 8.3 7
+307 1.3 1 6.3 7
+308 1.7 1 6.7 7
+309 1.9 0 6.9 6
+310 2.7 1 7.7 7
+311 1.5 0 6.5 6
+312 1.3 0 6.3 6
+313 R 1.3 2 6.3 8 | Poste com pouca fiação
+314 R 1.3 1 6.3 7 | Poste com pouca fiação
+315 1.5 0 6.5 6
+316 1.3 2 6.3 8
+317 1.9 1 6.9 7
+318 1.3 1 6.3 7
+319 1.3 0 6.3 6
+320 3.1 0 8.1 6
+321 1.3 0 6.3 6
+322 1.5 0 6.5 6
+323 1.9 0 6.9 6
+324 1.5 0 6.5 6
+325 R 1.1 0 6.1 6 | Vegetação encobre o poste
+326 1.3 0 6.3 6
+327 1.5 0 6.5 6
+328 1.3 1 6.3 7
+329 1.5 1 6.5 7
+330 R 0 2 7 8 | Dois postes lado a lado, zoom pega os dois
+331 1.5 1 6.5 7
+332 R 1.1 0 6.1 6 | Poste inclinado
+333 1.3 1 6.3 7
+334 1.5 0 6.5 6
+335 1.5 1 6.5 7
+336 2.5 1 7.5 7
+337 R 1.1 0 6.1 6 | Poste encostado na fachada
+338 2.1 1 7.1 7
+339 1.5 1 6.5 7
+340 2.3 0 7.3 6
+341 1.5 0 6.5 6
+342 1.5 0 6.5 6
+343 0.9 0 5.9 6
+344 R 1.1 0 8.1 6 | Dois postes lado a lado, zoom pega os dois
+345 0.9 0 5.9 6
+346 1.7 1 6.7 7
+347 1.1 0 6.1 6
+348 1.3 0 6.3 6
+349 1.3 1 6.3 7
+350 R 1.3 2 6.3 8 | Poste inclinado
+351 3.1 0 8.1 6
+352 2.9 0 7.9 6
+353 1.3 1 6.3 7
+354 1.5 1 6.5 7
+355 1.3 0 6.3 6
+356 R 1.9 0 6.9 6 | Poste encostado na fachada
+357 R 0 0 5 6 | Poste no canto da foto
+358 1.3 0 6.3 6
+359 R 0.9 0 5.9 6 | Foto com pouca nitidez
+360 1.7 0 6.7 6
+361 1.3 0 6.3 6
+362 R 1.5 0 6.5 6 | Poste encostado na fachada
+363 1.3 1 6.3 7
+364 2.5 0 7.5 6
+365 1.3 0 6.3 6
+366 1.3 0 6.3 6
+367 1.3 1 6.3 7
+368 R 1.1 1 6.1 7 | Há um segundo poste ao lado; zoom feito no poste central
+369 1.9 0 6.9 6
+370 1.1 1 6.1 7
+371 1.3 0 6.3 6
+372 1.3 1 6.3 7
+373 1.1 0 6.1 6
+374 1.5 0 6.5 6
+375 1.3 1 6.3 7
+376 2.1 0 7.1 6
+377 1.3 1 6.3 7
+378 1.5 0 6.5 6
+379 1.7 0 6.7 6
+380 R 3.1 0 8.1 6 | Poste encostado na fachada
+381 2.1 0 7.1 6
+382 1.9 1 6.9 7
+383 R 0.9 1 5.9 7 | Poste com pouca fiação
+384 1.1 0 6.1 6
+385 R 1.5 1 6.5 7 | Poste com pouca fiação
+386 R 3.9 0 8.9 6 | Há um segundo poste ao lado; zoom feito no poste central
+387 1.5 0 6.5 6
+388 1.3 0 6.3 6
+389 1.3 0 6.3 6
+390 R 1.3 1 6.3 7 | Vegetação encobre o poste
+391 R 1.1 2 6.1 8 | Poste com pouca fiação
+392 1.1 1 6.1 7
+393 R 2.5 2 9.5 8 | Dois postes lado a lado, zoom pega os dois
+394 N | Foto sem poste visível
+395 2.1 0 7.1 6
+396 2.1 1 7.1 7
+397 1.1 1 6.1 7
+398 1.5 1 6.5 7
+399 2.5 0 7.5 6
+400 1.7 0 6.7 6
+401 1.7 0 6.7 6
+402 0.7 0 5.7 6
+403 1.1 1 6.1 7
+404 1.9 0 6.9 6
+405 1.3 0 6.3 6
+406 1.7 0 6.7 6
+407 1.3 0 6.3 6
+408 1.3 0 6.3 6
+409 1.5 1 6.5 7
+410 1.1 1 6.1 7
+411 1.7 0 6.7 6
+412 2.1 0 7.1 6
+413 1.7 0 6.7 6
+414 1.5 1 6.5 7
+415 1.5 0 6.5 6
+416 R 1.1 0 6.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+417 2.3 0 7.3 6
+418 1.7 0 6.7 6
+419 3.5 0 8.5 6
+420 2.1 0 7.1 6
+421 1.9 0 6.9 6
+422 2.3 0 7.3 6
+423 1.3 0 6.3 6
+424 1.3 0 6.3 6
+425 1.7 0 6.7 6
+426 1.5 0 6.5 6
+427 1.9 1 6.9 7
+428 1.3 1 6.3 7
+429 R 2.5 0 7.5 6 | Há um segundo poste ao lado; zoom feito no poste central
+430 2.7 1 7.7 7
+431 1.9 0 6.9 6
+432 1.9 1 6.9 7
+433 R 0.9 0 5.9 6 | Poste encostado na fachada
+434 1.5 0 6.5 6
+435 1.3 0 6.3 6
+436 1.3 1 6.3 7
+437 1.5 0 6.5 6
+438 R 1.9 0 6.9 6 | Há um segundo poste ao lado; zoom feito no poste central
+439 1.9 1 6.9 7
+440 R 1.3 1 6.3 7 | Vegetação encobre o poste; Poste com pouca fiação
+441 1.3 0 6.3 6
+442 1.9 0 6.9 6
+443 1.9 1 6.9 7
+444 3.7 0 8.7 6
+445 1.5 0 6.5 6
+446 1.5 0 6.5 6
+447 2.1 1 7.1 7
+448 1.9 0 6.9 6
+449 1.3 1 6.3 7
+450 1.1 0 6.1 6
+451 3.5 0 8.5 6
+452 R 0 4 5 10 | Poste com pouca fiação
+453 1.5 0 6.5 6
+454 0.5 1 5.5 7
+455 1.1 0 6.1 6
+456 1.7 1 6.7 7
+457 1.5 0 6.5 6
+458 1.3 0 6.3 6
+459 R 0.9 1 5.9 7 | Poste com pouca fiação
+460 R 4.9 0 9.9 6 | Poste com pouca fiação
+461 R 1.1 0 6.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+462 1.3 0 6.3 6
+463 1.9 0 6.9 6
+464 R 1.1 1 6.1 7 | Poste com pouca fiação
+465 2.1 0 7.1 6
+466 1.9 0 6.9 6
+467 1.7 0 6.7 6
+468 1.7 0 6.7 6
+469 1.3 1 6.3 7
+470 R 0.5 1 7.5 7 | Dois postes lado a lado, zoom pega os dois
+471 1.9 1 6.9 7
+472 1.7 0 6.7 6
+473 1.5 1 6.5 7
+474 1.5 1 6.5 7
+475 1.1 1 6.1 7
+476 R 3.9 0 8.9 6 | Poste inclinado
+477 R 1.9 0 6.9 6 | Vegetação encobre o poste
+478 1.5 0 6.5 6
+479 0.3 0 5.3 6
+480 4.3 0 9.3 6
+481 1.5 1 6.5 7
+482 1.1 0 6.1 6
+483 3.9 2 8.9 8
+484 1.7 0 6.7 6
+485 N | Foto sem poste visível
+486 1.3 0 6.3 6
+487 1.1 0 6.1 6
+488 1.5 1 6.5 7
+489 3.7 1 8.7 7
+490 1.7 1 6.7 7
+491 3.1 1 8.1 7
+492 1.5 0 6.5 6
+493 1.7 1 6.7 7
+494 1.1 1 6.1 7
+495 1.3 1 6.3 7
+496 1.5 1 6.5 7
+497 1.7 1 6.7 7
+498 1.9 2 6.9 8
+499 1.7 0 6.7 6
+500 R 0.9 1 7.9 7 | Dois postes lado a lado, zoom pega os dois
+501 2.7 0 7.7 6
+502 2.1 0 7.1 6
+503 R 1.9 1 8.9 7 | Dois postes lado a lado, zoom pega os dois
+504 1.1 1 6.1 7
+505 1.5 0 6.5 6
+506 1.7 0 6.7 6
+507 1.5 2 6.5 8
+508 1.3 1 6.3 7
+509 1.5 0 6.5 6
+510 R 0.9 1 5.9 7 | Poste com pouca fiação
+511 1.3 0 6.3 6
+512 2.5 1 7.5 7
+513 1.5 1 6.5 7
+514 1.7 0 6.7 6
+515 1.3 1 6.3 7
+516 1.3 0 6.3 6
+517 1.3 0 6.3 6
+518 2.1 1 7.1 7
+519 2.5 0 7.5 6
+520 1.5 0 6.5 6
+521 1.7 0 6.7 6
+522 R 0.1 0 5.1 6 | Vegetação encobre o poste
+523 R 1.1 0 6.1 6 | Há um segundo poste ao lado; zoom feito no poste central
+524 0.9 1 5.9 7
+525 1.3 0 6.3 6
+526 R 5 0 10 6 | Poste no canto da foto; Há um segundo poste ao lado; zoom feito no poste central
+527 R 2.1 1 7.1 7 | Poste com pouca fiação
+528 1.3 0 6.3 6
+529 1.1 0 6.1 6
+530 2.1 1 7.1 7
+531 1.9 0 6.9 6
+532 1.7 0 6.7 6
+533 1.3 0 6.3 6
+534 1.9 1 6.9 7
+535 1.9 1 6.9 7
+536 1.9 0 6.9 6
+537 0.5 0 5.5 6
+538 1.7 1 6.7 7
+539 N | Foto sem poste visível
+540 1.7 1 6.7 7
+541 R 2.9 0 7.9 6 | Vegetação encobre o poste
+542 1.3 0 6.3 6
+543 1.5 0 6.5 6
+544 R 1.1 1 6.1 7 | Poste com pouca fiação
+545 1.3 0 6.3 6
+546 2.1 0 7.1 6
+547 1.7 2 6.7 8
+548 1.7 1 6.7 7
+549 R 1.3 0 6.3 6 | Poste encostado na fachada
+550 1.9 0 6.9 6
+551 R 1.7 0 6.7 6 | Poste encostado na fachada
+552 1.5 0 6.5 6
+553 N | Foto sem poste visível
+554 1.3 0 6.3 6
+555 1.5 1 6.5 7
+556 1.3 0 6.3 6
+557 1.7 1 6.7 7
+558 1.3 0 6.3 6
+559 1.3 1 6.3 7
+560 R 2.9 1 7.9 7 | Poste encostado na fachada
+561 1.7 0 6.7 6
+562 2.5 0 7.5 6
+563 1.5 0 6.5 6
+564 R 3.9 0 8.9 6 | Poste com pouca fiação
+565 R 3.7 1 8.7 7 | Poste com pouca fiação
+566 R 2.1 1 7.1 7 | Poste com pouca fiação
+567 R 5 1 10 7 | Poste com pouca fiação
+568 R 1.3 2 6.3 8 | Poste com pouca fiação
+569 R 3.1 1 8.1 7 | Poste com pouca fiação
+570 R 2.5 0 7.5 6 | Poste com pouca fiação
+571 R 2.3 0 7.3 6 | Poste com pouca fiação
+572 R 3.3 0 8.3 6 | Poste com pouca fiação
+573 R 3.9 2 8.9 8 | Poste com pouca fiação
+574 R 3.3 1 8.3 7 | Poste com pouca fiação
+575 R 0 0 5 6 | Poste no canto da foto; Poste com pouca fiação
+576 R 2.1 2 7.1 8 | Poste com pouca fiação
+577 R 2.9 0 7.9 6 | Poste com pouca fiação
+578 R 1.1 0 6.1 6 | Poste com pouca fiação
+579 2.9 2 7.9 8
+580 R 5 0 10 6 | Poste no canto da foto; Poste com pouca fiação
+581 1.9 0 6.9 6
+582 R 3.1 1 8.1 7 | Poste com pouca fiação
+583 R 2.9 1 7.9 7 | Poste com pouca fiação
+584 R 1.1 0 6.1 6 | Poste com pouca fiação
+585 R 2.9 1 7.9 7 | Poste com pouca fiação
+586 R 1.7 2 6.7 8 | Vegetação encobre o poste; Poste com pouca fiação
+587 R 3.3 1 8.3 7 | Poste com pouca fiação
+588 R 3.3 2 8.3 8 | Poste com pouca fiação
+589 R 3.3 1 8.3 7 | Poste com pouca fiação
+590 R 3.1 2 8.1 8 | Poste com pouca fiação
+591 R 1.9 2 6.9 8 | Poste inclinado; Há um segundo poste ao lado; zoom feito no poste central
+592 R 5 1 10 7 | Poste inclinado; Poste com pouca fiação
+593 R 3.5 2 8.5 8 | Poste com pouca fiação
+594 R 3.7 2 8.7 8 | Poste com pouca fiação
+595 R 3.5 2 8.5 8 | Poste com pouca fiação
+596 R 2.1 1 7.1 7 | Poste com pouca fiação
+597 R 3.1 2 8.1 8 | Poste com pouca fiação
+598 R 2.1 2 7.1 8 | Poste com pouca fiação
+599 R 0.9 2 5.9 8 | Vegetação encobre o poste; Poste com pouca fiação
